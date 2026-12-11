@@ -1,174 +1,21 @@
 {
- "updated": "2026-10-16T19:37:03Z",
+ "updated": "2026-12-11T23:46:21Z",
  "source": "GDELT storyboard surges matched to sites within 75 km (cables 50 km, chokepoints 150 km); see pipeline/live/story_scenarios.py",
  "items": [
   {
    "cat": "conflict",
-   "label": "Attacks near Riyadh",
-   "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh 7 power plant (1.3 GW, gas) and 6 more within 65 km. In the news: Killed attack Riyadh airport Saudi authorities.",
-   "url": "https://www.dunfermlinepress.com/news/national/26625812.12-killed-attack-riyadh-airport---saudi-authorities/",
-   "shocks": [
-    [
-     "zone",
-     [
-      46.77,
-      24.64,
-      65
-     ],
-     0.85
-    ]
-   ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       46.77,
-       24.64,
-       15
-      ],
-      0.35
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       46.77,
-       24.64,
-       65
-      ],
-      0.85
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       46.77,
-       24.64,
-       120
-      ],
-      1.0
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Calms down: only the nearest site, Riyadh, is hit, 35% damage within 15 km.",
-    "cur": "As reported: 9 sites within 65 km, 85% damage.",
-    "esc": "Spreads to 120 km, 100% damage, reaching 3 more sites (Jafurah Cogeneration power plant, Riyadh City-13 power station …)."
-   },
-   "trend": "rising",
-   "likely": "esc",
-   "at": [
-    46.77,
-    24.64
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Riyadh, Saudi Arabia",
-   "t": "2026-10-10T00:00:00Z",
-   "z": 997.1,
-   "matched": [
-    "Saudi Aramco Riyadh Refinery",
-    "Riyadh 5 power plant",
-    "Riyadh 7 power plant",
-    "Riyadh PP11 power station",
-    "Riyadh 8 power plant",
-    "Riyadh 10 power plant",
-    "Riyadh 9 power plant",
-    "Riyadh City-14 power station"
-   ]
-  },
-  {
-   "cat": "storm",
-   "label": "Hurricane Simon",
-   "why": "Manzanillo (Manuel Álvarez Moreno) power station, Manzanillo, Manzanillo (Mexico) LNG Terminal within 150 km; winds up to 135 knots (NASA EONET).",
-   "url": "https://www.metoc.navy.mil/jtwc/products/ep2026.tcw",
-   "shocks": [
-    [
-     "zone",
-     [
-      -105,
-      18.4,
-      150
-     ],
-     0.7
-    ]
-   ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       -105,
-       18.4,
-       90
-      ],
-      0.35
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       -105,
-       18.4,
-       150
-      ],
-      0.7
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       -105,
-       18.4,
-       200
-      ],
-      0.95
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Lighter than feared: 90 km around the storm's landfall, 35% damage, repaired fast.",
-    "cur": "As reported: 150 km around the storm's landfall, 70% damage.",
-    "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 95% damage."
-   },
-   "trend": "steady",
-   "likely": "cur",
-   "at": [
-    -105,
-    18.4
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Hurricane Simon",
-   "t": "2026-10-11T06:00:00Z",
-   "z": 135.0,
-   "matched": [
-    "Manzanillo (Manuel Álvarez Moreno) power station",
-    "Manzanillo",
-    "Manzanillo (Mexico) LNG Terminal"
-   ]
-  },
-  {
-   "cat": "conflict",
    "label": "Strikes near Kyiv",
-   "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Russian strikes Ukrainian cities kill least attack Kyiv saw coming.",
-   "url": "https://www.penarthtimes.co.uk/news/national/26615429.russian-strikes-ukrainian-cities-kill-least-21-attack-kyiv-saw-coming/",
+   "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Attacks in Kyiv and Kharkiv kill 14 people as Russia intensifies city strikes.",
+   "url": "https://www.asianimage.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/",
    "shocks": [
     [
      "zone",
      [
       30.52,
-      50.44,
+      50.45,
       25
      ],
-     0.6
+     0.55
     ]
    ],
    "levels": {
@@ -177,10 +24,10 @@
       "zone",
       [
        30.52,
-       50.44,
+       50.45,
        10
       ],
-      0.25
+      0.2
      ]
     ],
     "cur": [
@@ -188,10 +35,10 @@
       "zone",
       [
        30.52,
-       50.44,
+       50.45,
        25
       ],
-      0.6
+      0.55
      ]
     ],
     "esc": [
@@ -199,50 +46,51 @@
       "zone",
       [
        30.52,
-       50.44,
+       50.45,
        45
       ],
-      0.85
+      0.8
      ]
     ]
    },
    "lv": {
-    "de": "Calms down: only the nearest site, Kyiv, is hit, 25% damage within 10 km.",
-    "cur": "As reported: 3 sites within 25 km, 60% damage.",
-    "esc": "Spreads to 45 km, 85% damage."
+    "de": "Calms down: only the nearest site, Kyiv, is hit, 20% damage within 10 km.",
+    "cur": "As reported: 3 sites within 25 km, 55% damage.",
+    "esc": "Spreads to 45 km, 80% damage."
    },
    "trend": "easing",
    "likely": "de",
    "at": [
     30.52,
-    50.44
+    50.45
    ],
    "months": [
-    "2026-10"
+    "2026-12"
    ],
-   "place": "Kyiv, Ukraine",
-   "t": "2026-10-07T00:00:00Z",
-   "z": 335.1,
+   "place": "Kyiv, Kyiv City, Ukraine",
+   "t": "2026-12-02T00:00:00Z",
+   "z": 292.7,
    "matched": [
     "Kyiv CHP-5 power station",
     "Kiev",
     "Kyiv"
-   ]
+   ],
+   "view": "warinfra"
   },
   {
-   "cat": "storm",
-   "label": "Hurricane Isaias",
-   "why": "McWilliams power station, Gulf Clean Energy Center, Pensacola and more within 150 km; winds up to 80 knots (NASA EONET).",
-   "url": "https://www.nhc.noaa.gov/archive/2026/ISAIAS.shtml",
+   "cat": "conflict",
+   "label": "Strikes near Gaza",
+   "why": "Paz Oil Ashdod Refinery, Ashqelon (oil port), Ashdod (oil port) and 8 more within 60 km. In the news: Israeli strike kills Hamas' military chief and 3 others in Gaza.",
+   "url": "https://www.nvdaily.com/associated_press_national/israeli-strike-kills-hamas-military-chief-in-gaza/article_d6d78544-c9f8-5b4a-9daa-b7548622bb7f.html",
    "shocks": [
     [
      "zone",
      [
-      -86.5,
-      30.8,
-      150
+      34.37,
+      31.42,
+      60
      ],
-     0.35
+     0.65
     ]
    ],
    "levels": {
@@ -250,76 +98,78 @@
      [
       "zone",
       [
-       -86.5,
-       30.8,
-       90
+       34.37,
+       31.42,
+       35
       ],
-      0.2
+      0.25
      ]
     ],
     "cur": [
      [
       "zone",
       [
-       -86.5,
-       30.8,
-       150
+       34.37,
+       31.42,
+       60
       ],
-      0.35
+      0.65
      ]
     ],
     "esc": [
      [
       "zone",
       [
-       -86.5,
-       30.8,
-       200
+       34.37,
+       31.42,
+       110
       ],
-      0.6
+      0.9
      ]
     ]
    },
    "lv": {
-    "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
-    "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
-    "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
+    "de": "Calms down: only the nearest site, Dorad power station, is hit, 25% damage within 35 km.",
+    "cur": "As reported: 11 sites within 60 km, 65% damage.",
+    "esc": "Spreads to 110 km, 90% damage, reaching 2 more sites (Gezer power station, Rotem OPC power station)."
    },
    "trend": "steady",
    "likely": "cur",
    "at": [
-    -86.5,
-    30.8
+    34.37,
+    31.42
    ],
    "months": [
-    "2026-10"
+    "2026-12"
    ],
-   "place": "Hurricane Isaias",
-   "t": "2026-10-10T03:00:00Z",
-   "z": 80.0,
+   "place": "Gaza, Palestinian Territory",
+   "t": "2026-12-06T00:00:00Z",
+   "z": 70.3,
    "matched": [
-    "McWilliams power station",
-    "Gulf Clean Energy Center",
-    "Pensacola",
-    "Goodway Refining Atmore Refinery",
-    "Lansing Smith Generating Plant",
-    "Joseph M Farley",
-    "Barry Steam Plant",
-    "Barry Steam Plant"
-   ]
+    "Ashqelon",
+    "Ashdod",
+    "Paz Oil Ashdod Refinery",
+    "Al Arish",
+    "Dorad power station",
+    "Zomet power station",
+    "Be'er Tuvia power station",
+    "Ramat Hovav power station",
+    "Ashkelon, Israel"
+   ],
+   "view": "warinfra"
   },
   {
    "cat": "conflict",
-   "label": "Missile strikes near Balakovo",
-   "why": "Saratovskaya HPP (1.4 GW, hydro), Balakovo CHP-4 power station (0.4 GW, gas) and Balakovo NPP (4.0 GW, nuclear) within 25 km. In the news: Putin defies trumps Ukraine ceasefire as Russian missiles hit power grid and American businesses.",
-   "url": "https://finchannel.com/putin-defies-trumps-ukraine-ceasefire-as-russian-missiles-hit-power-grid-and-american-businesses/138155/americas/white-house-en/2026/10/",
+   "label": "Missile strikes near Sea of Japan",
+   "why": "Hunchun power station (0.7 GW, coal) within 75 km. In the news: North Korean ballistic missile flies about 800 km toward Sea of Japan.",
+   "url": "https://www.azernews.az/region/268934.html",
    "shocks": [
     [
      "zone",
      [
-      47.8,
-      52.03,
-      25
+      130.28,
+      42.26,
+      75
      ],
      0.7
     ]
@@ -329,9 +179,9 @@
      [
       "zone",
       [
-       47.8,
-       52.03,
-       10
+       130.28,
+       42.26,
+       75
       ],
       0.3
      ]
@@ -340,9 +190,9 @@
      [
       "zone",
       [
-       47.8,
-       52.03,
-       25
+       130.28,
+       42.26,
+       75
       ],
       0.7
      ]
@@ -351,145 +201,130 @@
      [
       "zone",
       [
-       47.8,
-       52.03,
-       45
+       130.28,
+       42.26,
+       135
       ],
       0.95
      ]
     ]
    },
    "lv": {
-    "de": "Calms down: only the nearest site, Saratovskaya HPP, is hit, 30% damage within 10 km.",
-    "cur": "As reported: 3 sites within 25 km, 70% damage.",
-    "esc": "Spreads to 45 km, 95% damage."
+    "de": "Calms down: only the nearest site, Hunchun power station, is hit, 30% damage within 75 km.",
+    "cur": "As reported: 1 site within 75 km, 70% damage.",
+    "esc": "Spreads to 135 km, 95% damage, reaching 2 more sites (Longhua Yanji power station, The March 17th  Power Plant)."
+   },
+   "trend": "rising",
+   "likely": "esc",
+   "at": [
+    130.28,
+    42.26
+   ],
+   "months": [
+    "2026-12"
+   ],
+   "place": "Sea of Japan, off Rajin",
+   "t": "2026-12-09T00:00:00Z",
+   "z": 54.7,
+   "matched": [
+    "Hunchun power station"
+   ],
+   "view": "warinfra"
+  },
+  {
+   "cat": "conflict",
+   "label": "Strikes near Riyadh",
+   "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh PP11 power station (1.8 GW, gas) and 6 more within 60 km. In the news: Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Dominican Republic Post - Caribbea…",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/oil-little-changed-on-supply-glut-fears-1036834401",
+   "shocks": [
+    [
+     "zone",
+     [
+      46.72,
+      24.69,
+      60
+     ],
+     0.55
+    ]
+   ],
+   "levels": {
+    "de": [
+     [
+      "zone",
+      [
+       46.72,
+       24.69,
+       10
+      ],
+      0.2
+     ]
+    ],
+    "cur": [
+     [
+      "zone",
+      [
+       46.72,
+       24.69,
+       60
+      ],
+      0.55
+     ]
+    ],
+    "esc": [
+     [
+      "zone",
+      [
+       46.72,
+       24.69,
+       110
+      ],
+      0.8
+     ]
+    ]
+   },
+   "lv": {
+    "de": "Calms down: only the nearest site, Riyadh 5 power plant, is hit, 20% damage within 10 km.",
+    "cur": "As reported: 9 sites within 60 km, 55% damage.",
+    "esc": "Spreads to 110 km, 80% damage, reaching 1 more site (Jafurah Cogeneration power plant)."
    },
    "trend": "easing",
    "likely": "de",
    "at": [
-    47.8,
-    52.03
+    46.72,
+    24.69
    ],
    "months": [
-    "2026-10"
+    "2026-12"
    ],
-   "place": "Balakovo, Saratovskaya Oblast', Russia",
-   "t": "2026-10-14T00:00:00Z",
-   "z": 177.6,
+   "place": "Riyadh, Riyadh Region, Saudi Arabia",
+   "t": "2026-12-09T00:00:00Z",
+   "z": 55.1,
    "matched": [
-    "Saratovskaya HPP",
-    "Balakovo CHP-4 power station",
-    "Balakovo NPP"
-   ]
-  },
-  {
-   "cat": "storm",
-   "label": "Cyclone Rachel",
-   "why": "Costa Azul LNG Terminal — Import Terminal, Baja California III power station, Presidente Juárez power station and more within 150 km; winds up to 50 knots (NASA EONET).",
-   "url": "https://www.metoc.navy.mil/jtwc/products/ep1826.tcw",
-   "shocks": [
-    [
-     "zone",
-     [
-      -116.3,
-      31.8,
-      150
-     ],
-     0.2
-    ]
+    "Saudi Aramco Riyadh Refinery",
+    "Riyadh 5 power plant",
+    "Riyadh PP11 power station",
+    "Riyadh 8 power plant",
+    "Riyadh 7 power plant",
+    "Riyadh 10 power plant",
+    "Riyadh 9 power plant",
+    "Riyadh City-14 power station"
    ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       -116.3,
-       31.8,
-       90
-      ],
-      0.1
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       -116.3,
-       31.8,
-       150
-      ],
-      0.2
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       -116.3,
-       31.8,
-       200
-      ],
-      0.45
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Lighter than feared: 90 km around the storm's landfall, 10% damage, repaired fast.",
-    "cur": "As reported: 150 km around the storm's landfall, 20% damage.",
-    "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 45% damage."
-   },
-   "trend": "steady",
-   "likely": "cur",
-   "at": [
-    -116.3,
-    31.8
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Cyclone Rachel",
-   "t": "2026-10-11T06:00:00Z",
-   "z": 50.0,
-   "matched": [
-    "Costa Azul LNG Terminal — Import Terminal",
-    "Baja California III power station",
-    "Presidente Juárez power station",
-    "Rosarito",
-    "Pio Pico energy center",
-    "Otay Mesa Generating Project",
-    "Tijuana (city)",
-    "Termoelectrica de Mexicali power station"
-   ]
+   "view": "warinfra"
   },
   {
    "cat": "conflict",
-   "label": "Missile strikes near Dhahran",
-   "why": "Saudi Aramco Ras Tanura Refinery, Bahrain Petroleum Company Refinery, Bahrain Hidd FLNG Terminal and 22 more within 75 km. In the news: Saudi aramco in Houthi crosshairs as missile attacks threaten Kingdoms energy hub.",
-   "url": "https://www.geo.tv/latest/686388-saudi-aramco-in-houthi-crosshairs-as-missile-attacks-threaten-kingdoms-energy-hub",
+   "label": "Attacks near Farasan",
+   "why": "Saudi Aramco Jazan Refinery, Jizan (oil port), Shuqaiq Steam Power Plant (2.6 GW, oil) and 2 more within 75 km. In the news: Saudi Arabia accuses Houthis of port attack, and other Mideast news.",
+   "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
    "shocks": [
     [
      "zone",
      [
-      50.14,
-      26.3,
+      42.12,
+      16.7,
       75
      ],
      0.7
-    ],
-    [
-     "cable",
-     "al-khobar-saudi-arabia",
-     1
-    ],
-    [
-     "cable",
-     "amwaj-island-bahrain",
-     1
-    ],
-    [
-     "cable",
-     "manama-bahrain",
-     1
     ]
    ],
    "levels": {
@@ -497,9 +332,9 @@
      [
       "zone",
       [
-       50.14,
-       26.3,
-       15
+       42.12,
+       16.7,
+       50
       ],
       0.3
      ]
@@ -508,394 +343,50 @@
      [
       "zone",
       [
-       50.14,
-       26.3,
+       42.12,
+       16.7,
        75
       ],
       0.7
-     ],
-     [
-      "cable",
-      "al-khobar-saudi-arabia",
-      1
-     ],
-     [
-      "cable",
-      "amwaj-island-bahrain",
-      1
-     ],
-     [
-      "cable",
-      "manama-bahrain",
-      1
      ]
     ],
     "esc": [
      [
       "zone",
       [
-       50.14,
-       26.3,
+       42.12,
+       16.7,
        135
       ],
       0.95
-     ],
-     [
-      "cable",
-      "al-khobar-saudi-arabia",
-      1
-     ],
-     [
-      "cable",
-      "amwaj-island-bahrain",
-      1
-     ],
-     [
-      "cable",
-      "manama-bahrain",
-      1
      ]
     ]
    },
    "lv": {
-    "de": "Calms down: only the nearest site, Al Dammam power plant, is hit, 30% damage within 15 km.",
-    "cur": "As reported: 25 sites within 75 km, 70% damage. Nearby cables cut.",
-    "esc": "Spreads to 135 km, 95% damage, reaching 11 more sites (Ain dar Oil Field (Saudi Arabia), SATORP Saudi Aramco Total Jubail Refinery …). Nearby cables cut."
+    "de": "Calms down: only the nearest site, Jizan, is hit, 30% damage within 50 km.",
+    "cur": "As reported: 5 sites within 75 km, 70% damage.",
+    "esc": "Spreads to 135 km, 95% damage, reaching 1 more site (Shuqaiq 2 Independent Water and Power Project)."
    },
-   "trend": "rising",
-   "likely": "esc",
+   "trend": "easing",
+   "likely": "de",
    "at": [
-    50.14,
-    26.3
+    42.12,
+    16.7
    ],
    "months": [
-    "2026-10"
+    "2026-12"
    ],
-   "place": "Dhahran, Ash Sharqiyah, Saudi Arabia",
-   "t": "2026-10-13T00:00:00Z",
-   "z": 219.6,
+   "place": "Farasan, Jizan, Saudi Arabia",
+   "t": "2026-12-05T00:00:00Z",
+   "z": 50.9,
    "matched": [
-    "Ras  Tannurah",
-    "Abqaiq Oil Field (Saudi Arabia)",
-    "Saudi Aramco Ras Tanura Refinery",
-    "Qatif Oil Field (Saudi Arabia)",
-    "Khuff Gas Field (Bahrain)",
-    "Bahrain Petroleum Company Refinery",
-    "Sitrah",
-    "Bahrain Hidd FLNG Terminal",
-    "Al Khobar, Saudi Arabia",
-    "Amwaj Island, Bahrain",
-    "Manama, Bahrain"
-   ]
-  },
-  {
-   "cat": "conflict",
-   "label": "Attacks near Ryazan",
-   "why": "TNK-BP Ryazan Refinery, Novo-Ryazan power station (0.3 GW, gas), Ryazanskaya GRES power station (1.9 GW, gas) and 1 more within 70 km. In the news: Ukraine resumes attacks on Russian oil refineries officials say after brief truce.",
-   "url": "https://www.mankatofreepress.com/news/business/ukraine-resumes-attacks-on-russian-oil-refineries-officials-say-after-brief-truce/article_561af0fd-3dc3-5b14-a87f-cae68c579826.html",
-   "shocks": [
-    [
-     "zone",
-     [
-      39.69,
-      54.63,
-      70
-     ],
-     0.65
-    ]
+    "Jizan",
+    "Saudi Aramco Jazan Refinery",
+    "Shuqaiq Steam Power Plant",
+    "Jizan Central power plant",
+    "Jizan IGCC power plant"
    ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       39.69,
-       54.63,
-       15
-      ],
-      0.25
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       39.69,
-       54.63,
-       70
-      ],
-      0.65
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       39.69,
-       54.63,
-       130
-      ],
-      0.9
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Calms down: only the nearest site, TNK-BP Ryazan Refinery, is hit, 25% damage within 15 km.",
-    "cur": "As reported: 4 sites within 70 km, 65% damage.",
-    "esc": "Spreads to 130 km, 90% damage, reaching 1 more site (Shatura GRES power station)."
-   },
-   "trend": "rising",
-   "likely": "esc",
-   "at": [
-    39.69,
-    54.63
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Ryazan, Ryazanskaya Oblast', Russia",
-   "t": "2026-10-13T00:00:00Z",
-   "z": 130.6,
-   "matched": [
-    "TNK-BP Ryazan Refinery",
-    "Novo-Ryazan power station",
-    "Ryazanskaya GRES power station",
-    "Ryazanskaya GRES power station"
-   ]
-  },
-  {
-   "cat": "conflict",
-   "label": "Fighting near Sanaa",
-   "why": "Sanaa (≈2.0 M people) within 25 km. In the news: Yemen fighting expands as Houthis attack Saudi airport what to know.",
-   "url": "https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know",
-   "shocks": [
-    [
-     "zone",
-     [
-      44.21,
-      15.35,
-      25
-     ],
-     0.7
-    ]
-   ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       44.21,
-       15.35,
-       10
-      ],
-      0.3
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       44.21,
-       15.35,
-       25
-      ],
-      0.7
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       44.21,
-       15.35,
-       45
-      ],
-      0.95
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Calms down: only the nearest site, Sanaa, is hit, 30% damage within 10 km.",
-    "cur": "As reported: 1 site within 25 km, 70% damage.",
-    "esc": "Spreads to 45 km, 95% damage."
-   },
-   "trend": "rising",
-   "likely": "esc",
-   "at": [
-    44.21,
-    15.35
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Sanaa, Sana', Yemen",
-   "t": "2026-10-10T00:00:00Z",
-   "z": 148.9,
-   "matched": [
-    "Sanaa"
-   ]
-  },
-  {
-   "cat": "conflict",
-   "label": "Missile strikes near Voronezh",
-   "why": "Novovoronezh (1.9 GW, nuclear) within 45 km. In the news: Ukraine says missile strike destroyed Russian warplanes at Voronezh airfield.",
-   "url": "https://www.themoscowtimes.com/2026/10/15/ukraine-says-missile-strike-destroyed-6-russian-warplanes-at-voronezh-airfield-a93991",
-   "shocks": [
-    [
-     "zone",
-     [
-      39.19,
-      51.66,
-      45
-     ],
-     0.65
-    ]
-   ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       39.19,
-       51.66,
-       45
-      ],
-      0.25
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       39.19,
-       51.66,
-       45
-      ],
-      0.65
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       39.19,
-       51.66,
-       85
-      ],
-      0.9
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Calms down: only the nearest site, Novovoronezh, is hit, 25% damage within 45 km.",
-    "cur": "As reported: 1 site within 45 km, 65% damage.",
-    "esc": "Spreads to 85 km, 90% damage."
-   },
-   "trend": "rising",
-   "likely": "esc",
-   "at": [
-    39.19,
-    51.66
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Voronezh, Russia",
-   "t": "2026-10-15T00:00:00Z",
-   "z": 126.2,
-   "matched": [
-    "Novovoronezh"
-   ]
-  },
-  {
-   "cat": "conflict",
-   "label": "Missile strikes near Aden",
-   "why": "ARC Aden Refinery, Aden (oil port) and Aden (≈1.0 M people) within 25 km. In the news: Houthis launch missile attack on Yemen presidential palace in Aden.",
-   "url": "https://arynews.tv/houthis-launch-missile-attack-on-yemen-presidential-palace-in-aden",
-   "shocks": [
-    [
-     "zone",
-     [
-      45.01,
-      12.78,
-      25
-     ],
-     0.7
-    ],
-    [
-     "cable",
-     "aden-yemen",
-     1
-    ]
-   ],
-   "levels": {
-    "de": [
-     [
-      "zone",
-      [
-       45.01,
-       12.78,
-       10
-      ],
-      0.3
-     ]
-    ],
-    "cur": [
-     [
-      "zone",
-      [
-       45.01,
-       12.78,
-       25
-      ],
-      0.7
-     ],
-     [
-      "cable",
-      "aden-yemen",
-      1
-     ]
-    ],
-    "esc": [
-     [
-      "zone",
-      [
-       45.01,
-       12.78,
-       45
-      ],
-      0.95
-     ],
-     [
-      "cable",
-      "aden-yemen",
-      1
-     ]
-    ]
-   },
-   "lv": {
-    "de": "Calms down: only the nearest site, Aden, is hit, 30% damage within 10 km.",
-    "cur": "As reported: 3 sites within 25 km, 70% damage. Nearby cables cut.",
-    "esc": "Spreads to 45 km, 95% damage. Nearby cables cut."
-   },
-   "trend": "rising",
-   "likely": "esc",
-   "at": [
-    45.01,
-    12.78
-   ],
-   "months": [
-    "2026-10"
-   ],
-   "place": "Aden, Yemen",
-   "t": "2026-10-15T00:00:00Z",
-   "z": 44.8,
-   "matched": [
-    "Aden",
-    "ARC Aden Refinery",
-    "Aden",
-    "Aden, Yemen"
-   ]
+   "view": "warinfra"
   }
  ],
  "windows": {
@@ -903,171 +394,18 @@
    "items": [
     {
      "cat": "conflict",
-     "label": "Attacks near Riyadh",
-     "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh 7 power plant (1.3 GW, gas) and 6 more within 65 km. In the news: Killed attack Riyadh airport Saudi authorities.",
-     "url": "https://www.dunfermlinepress.com/news/national/26625812.12-killed-attack-riyadh-airport---saudi-authorities/",
-     "shocks": [
-      [
-       "zone",
-       [
-        46.77,
-        24.64,
-        65
-       ],
-       0.85
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         15
-        ],
-        0.35
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         65
-        ],
-        0.85
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         120
-        ],
-        1.0
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Riyadh, is hit, 35% damage within 15 km.",
-      "cur": "As reported: 9 sites within 65 km, 85% damage.",
-      "esc": "Spreads to 120 km, 100% damage, reaching 3 more sites (Jafurah Cogeneration power plant, Riyadh City-13 power station …)."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      46.77,
-      24.64
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Riyadh, Saudi Arabia",
-     "t": "2026-10-10T00:00:00Z",
-     "z": 997.1,
-     "matched": [
-      "Saudi Aramco Riyadh Refinery",
-      "Riyadh 5 power plant",
-      "Riyadh 7 power plant",
-      "Riyadh PP11 power station",
-      "Riyadh 8 power plant",
-      "Riyadh 10 power plant",
-      "Riyadh 9 power plant",
-      "Riyadh City-14 power station"
-     ]
-    },
-    {
-     "cat": "storm",
-     "label": "Hurricane Simon",
-     "why": "Manzanillo (Manuel Álvarez Moreno) power station, Manzanillo, Manzanillo (Mexico) LNG Terminal within 150 km; winds up to 135 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/ep2026.tcw",
-     "shocks": [
-      [
-       "zone",
-       [
-        -105,
-        18.4,
-        150
-       ],
-       0.7
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         90
-        ],
-        0.35
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         150
-        ],
-        0.7
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         200
-        ],
-        0.95
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 35% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 70% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 95% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -105,
-      18.4
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Hurricane Simon",
-     "t": "2026-10-11T06:00:00Z",
-     "z": 135.0,
-     "matched": [
-      "Manzanillo (Manuel Álvarez Moreno) power station",
-      "Manzanillo",
-      "Manzanillo (Mexico) LNG Terminal"
-     ]
-    },
-    {
-     "cat": "conflict",
      "label": "Strikes near Kyiv",
-     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Russian strikes Ukrainian cities kill least attack Kyiv saw coming.",
-     "url": "https://www.penarthtimes.co.uk/news/national/26615429.russian-strikes-ukrainian-cities-kill-least-21-attack-kyiv-saw-coming/",
+     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Attacks in Kyiv and Kharkiv kill 14 people as Russia intensifies city strikes.",
+     "url": "https://www.asianimage.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/",
      "shocks": [
       [
        "zone",
        [
         30.52,
-        50.44,
+        50.45,
         25
        ],
-       0.6
+       0.55
       ]
      ],
      "levels": {
@@ -1076,10 +414,10 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          10
         ],
-        0.25
+        0.2
        ]
       ],
       "cur": [
@@ -1087,10 +425,10 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          25
         ],
-        0.6
+        0.55
        ]
       ],
       "esc": [
@@ -1098,50 +436,51 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          45
         ],
-        0.85
+        0.8
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Kyiv, is hit, 25% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 60% damage.",
-      "esc": "Spreads to 45 km, 85% damage."
+      "de": "Calms down: only the nearest site, Kyiv, is hit, 20% damage within 10 km.",
+      "cur": "As reported: 3 sites within 25 km, 55% damage.",
+      "esc": "Spreads to 45 km, 80% damage."
      },
      "trend": "easing",
      "likely": "de",
      "at": [
       30.52,
-      50.44
+      50.45
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Kyiv, Ukraine",
-     "t": "2026-10-07T00:00:00Z",
-     "z": 335.1,
+     "place": "Kyiv, Kyiv City, Ukraine",
+     "t": "2026-12-02T00:00:00Z",
+     "z": 292.7,
      "matched": [
       "Kyiv CHP-5 power station",
       "Kiev",
       "Kyiv"
-     ]
+     ],
+     "view": "warinfra"
     },
     {
-     "cat": "storm",
-     "label": "Hurricane Isaias",
-     "why": "McWilliams power station, Gulf Clean Energy Center, Pensacola and more within 150 km; winds up to 80 knots (NASA EONET).",
-     "url": "https://www.nhc.noaa.gov/archive/2026/ISAIAS.shtml",
+     "cat": "conflict",
+     "label": "Strikes near Gaza",
+     "why": "Paz Oil Ashdod Refinery, Ashqelon (oil port), Ashdod (oil port) and 8 more within 60 km. In the news: Israeli strike kills Hamas' military chief and 3 others in Gaza.",
+     "url": "https://www.nvdaily.com/associated_press_national/israeli-strike-kills-hamas-military-chief-in-gaza/article_d6d78544-c9f8-5b4a-9daa-b7548622bb7f.html",
      "shocks": [
       [
        "zone",
        [
-        -86.5,
-        30.8,
-        150
+        34.37,
+        31.42,
+        60
        ],
-       0.35
+       0.65
       ]
      ],
      "levels": {
@@ -1149,76 +488,78 @@
        [
         "zone",
         [
-         -86.5,
-         30.8,
-         90
+         34.37,
+         31.42,
+         35
         ],
-        0.2
+        0.25
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         -86.5,
-         30.8,
-         150
+         34.37,
+         31.42,
+         60
         ],
-        0.35
+        0.65
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         -86.5,
-         30.8,
-         200
+         34.37,
+         31.42,
+         110
         ],
-        0.6
+        0.9
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
+      "de": "Calms down: only the nearest site, Dorad power station, is hit, 25% damage within 35 km.",
+      "cur": "As reported: 11 sites within 60 km, 65% damage.",
+      "esc": "Spreads to 110 km, 90% damage, reaching 2 more sites (Gezer power station, Rotem OPC power station)."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      -86.5,
-      30.8
+      34.37,
+      31.42
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Hurricane Isaias",
-     "t": "2026-10-10T03:00:00Z",
-     "z": 80.0,
+     "place": "Gaza, Palestinian Territory",
+     "t": "2026-12-06T00:00:00Z",
+     "z": 70.3,
      "matched": [
-      "McWilliams power station",
-      "Gulf Clean Energy Center",
-      "Pensacola",
-      "Goodway Refining Atmore Refinery",
-      "Lansing Smith Generating Plant",
-      "Joseph M Farley",
-      "Barry Steam Plant",
-      "Barry Steam Plant"
-     ]
+      "Ashqelon",
+      "Ashdod",
+      "Paz Oil Ashdod Refinery",
+      "Al Arish",
+      "Dorad power station",
+      "Zomet power station",
+      "Be'er Tuvia power station",
+      "Ramat Hovav power station",
+      "Ashkelon, Israel"
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "conflict",
-     "label": "Missile strikes near Balakovo",
-     "why": "Saratovskaya HPP (1.4 GW, hydro), Balakovo CHP-4 power station (0.4 GW, gas) and Balakovo NPP (4.0 GW, nuclear) within 25 km. In the news: Putin defies trumps Ukraine ceasefire as Russian missiles hit power grid and American businesses.",
-     "url": "https://finchannel.com/putin-defies-trumps-ukraine-ceasefire-as-russian-missiles-hit-power-grid-and-american-businesses/138155/americas/white-house-en/2026/10/",
+     "label": "Missile strikes near Sea of Japan",
+     "why": "Hunchun power station (0.7 GW, coal) within 75 km. In the news: North Korean ballistic missile flies about 800 km toward Sea of Japan.",
+     "url": "https://www.azernews.az/region/268934.html",
      "shocks": [
       [
        "zone",
        [
-        47.8,
-        52.03,
-        25
+        130.28,
+        42.26,
+        75
        ],
        0.7
       ]
@@ -1228,9 +569,9 @@
        [
         "zone",
         [
-         47.8,
-         52.03,
-         10
+         130.28,
+         42.26,
+         75
         ],
         0.3
        ]
@@ -1239,9 +580,9 @@
        [
         "zone",
         [
-         47.8,
-         52.03,
-         25
+         130.28,
+         42.26,
+         75
         ],
         0.7
        ]
@@ -1250,145 +591,130 @@
        [
         "zone",
         [
-         47.8,
-         52.03,
-         45
+         130.28,
+         42.26,
+         135
         ],
         0.95
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Saratovskaya HPP, is hit, 30% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 70% damage.",
-      "esc": "Spreads to 45 km, 95% damage."
+      "de": "Calms down: only the nearest site, Hunchun power station, is hit, 30% damage within 75 km.",
+      "cur": "As reported: 1 site within 75 km, 70% damage.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 2 more sites (Longhua Yanji power station, The March 17th  Power Plant)."
+     },
+     "trend": "rising",
+     "likely": "esc",
+     "at": [
+      130.28,
+      42.26
+     ],
+     "months": [
+      "2026-12"
+     ],
+     "place": "Sea of Japan, off Rajin",
+     "t": "2026-12-09T00:00:00Z",
+     "z": 54.7,
+     "matched": [
+      "Hunchun power station"
+     ],
+     "view": "warinfra"
+    },
+    {
+     "cat": "conflict",
+     "label": "Strikes near Riyadh",
+     "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh PP11 power station (1.8 GW, gas) and 6 more within 60 km. In the news: Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Dominican Republic Post - Caribbea…",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/oil-little-changed-on-supply-glut-fears-1036834401",
+     "shocks": [
+      [
+       "zone",
+       [
+        46.72,
+        24.69,
+        60
+       ],
+       0.55
+      ]
+     ],
+     "levels": {
+      "de": [
+       [
+        "zone",
+        [
+         46.72,
+         24.69,
+         10
+        ],
+        0.2
+       ]
+      ],
+      "cur": [
+       [
+        "zone",
+        [
+         46.72,
+         24.69,
+         60
+        ],
+        0.55
+       ]
+      ],
+      "esc": [
+       [
+        "zone",
+        [
+         46.72,
+         24.69,
+         110
+        ],
+        0.8
+       ]
+      ]
+     },
+     "lv": {
+      "de": "Calms down: only the nearest site, Riyadh 5 power plant, is hit, 20% damage within 10 km.",
+      "cur": "As reported: 9 sites within 60 km, 55% damage.",
+      "esc": "Spreads to 110 km, 80% damage, reaching 1 more site (Jafurah Cogeneration power plant)."
      },
      "trend": "easing",
      "likely": "de",
      "at": [
-      47.8,
-      52.03
+      46.72,
+      24.69
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Balakovo, Saratovskaya Oblast', Russia",
-     "t": "2026-10-14T00:00:00Z",
-     "z": 177.6,
+     "place": "Riyadh, Riyadh Region, Saudi Arabia",
+     "t": "2026-12-09T00:00:00Z",
+     "z": 55.1,
      "matched": [
-      "Saratovskaya HPP",
-      "Balakovo CHP-4 power station",
-      "Balakovo NPP"
-     ]
-    },
-    {
-     "cat": "storm",
-     "label": "Cyclone Rachel",
-     "why": "Costa Azul LNG Terminal — Import Terminal, Baja California III power station, Presidente Juárez power station and more within 150 km; winds up to 50 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/ep1826.tcw",
-     "shocks": [
-      [
-       "zone",
-       [
-        -116.3,
-        31.8,
-        150
-       ],
-       0.2
-      ]
+      "Saudi Aramco Riyadh Refinery",
+      "Riyadh 5 power plant",
+      "Riyadh PP11 power station",
+      "Riyadh 8 power plant",
+      "Riyadh 7 power plant",
+      "Riyadh 10 power plant",
+      "Riyadh 9 power plant",
+      "Riyadh City-14 power station"
      ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         90
-        ],
-        0.1
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         150
-        ],
-        0.2
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         200
-        ],
-        0.45
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 10% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 20% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 45% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -116.3,
-      31.8
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Cyclone Rachel",
-     "t": "2026-10-11T06:00:00Z",
-     "z": 50.0,
-     "matched": [
-      "Costa Azul LNG Terminal — Import Terminal",
-      "Baja California III power station",
-      "Presidente Juárez power station",
-      "Rosarito",
-      "Pio Pico energy center",
-      "Otay Mesa Generating Project",
-      "Tijuana (city)",
-      "Termoelectrica de Mexicali power station"
-     ]
+     "view": "warinfra"
     },
     {
      "cat": "conflict",
-     "label": "Missile strikes near Dhahran",
-     "why": "Saudi Aramco Ras Tanura Refinery, Bahrain Petroleum Company Refinery, Bahrain Hidd FLNG Terminal and 22 more within 75 km. In the news: Saudi aramco in Houthi crosshairs as missile attacks threaten Kingdoms energy hub.",
-     "url": "https://www.geo.tv/latest/686388-saudi-aramco-in-houthi-crosshairs-as-missile-attacks-threaten-kingdoms-energy-hub",
+     "label": "Attacks near Farasan",
+     "why": "Saudi Aramco Jazan Refinery, Jizan (oil port), Shuqaiq Steam Power Plant (2.6 GW, oil) and 2 more within 75 km. In the news: Saudi Arabia accuses Houthis of port attack, and other Mideast news.",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
      "shocks": [
       [
        "zone",
        [
-        50.14,
-        26.3,
+        42.12,
+        16.7,
         75
        ],
        0.7
-      ],
-      [
-       "cable",
-       "al-khobar-saudi-arabia",
-       1
-      ],
-      [
-       "cable",
-       "amwaj-island-bahrain",
-       1
-      ],
-      [
-       "cable",
-       "manama-bahrain",
-       1
       ]
      ],
      "levels": {
@@ -1396,9 +722,9 @@
        [
         "zone",
         [
-         50.14,
-         26.3,
-         15
+         42.12,
+         16.7,
+         50
         ],
         0.3
        ]
@@ -1407,394 +733,50 @@
        [
         "zone",
         [
-         50.14,
-         26.3,
+         42.12,
+         16.7,
          75
         ],
         0.7
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         50.14,
-         26.3,
+         42.12,
+         16.7,
          135
         ],
         0.95
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Al Dammam power plant, is hit, 30% damage within 15 km.",
-      "cur": "As reported: 25 sites within 75 km, 70% damage. Nearby cables cut.",
-      "esc": "Spreads to 135 km, 95% damage, reaching 11 more sites (Ain dar Oil Field (Saudi Arabia), SATORP Saudi Aramco Total Jubail Refinery …). Nearby cables cut."
+      "de": "Calms down: only the nearest site, Jizan, is hit, 30% damage within 50 km.",
+      "cur": "As reported: 5 sites within 75 km, 70% damage.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 1 more site (Shuqaiq 2 Independent Water and Power Project)."
      },
-     "trend": "rising",
-     "likely": "esc",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      50.14,
-      26.3
+      42.12,
+      16.7
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Dhahran, Ash Sharqiyah, Saudi Arabia",
-     "t": "2026-10-13T00:00:00Z",
-     "z": 219.6,
+     "place": "Farasan, Jizan, Saudi Arabia",
+     "t": "2026-12-05T00:00:00Z",
+     "z": 50.9,
      "matched": [
-      "Ras  Tannurah",
-      "Abqaiq Oil Field (Saudi Arabia)",
-      "Saudi Aramco Ras Tanura Refinery",
-      "Qatif Oil Field (Saudi Arabia)",
-      "Khuff Gas Field (Bahrain)",
-      "Bahrain Petroleum Company Refinery",
-      "Sitrah",
-      "Bahrain Hidd FLNG Terminal",
-      "Al Khobar, Saudi Arabia",
-      "Amwaj Island, Bahrain",
-      "Manama, Bahrain"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Attacks near Ryazan",
-     "why": "TNK-BP Ryazan Refinery, Novo-Ryazan power station (0.3 GW, gas), Ryazanskaya GRES power station (1.9 GW, gas) and 1 more within 70 km. In the news: Ukraine resumes attacks on Russian oil refineries officials say after brief truce.",
-     "url": "https://www.mankatofreepress.com/news/business/ukraine-resumes-attacks-on-russian-oil-refineries-officials-say-after-brief-truce/article_561af0fd-3dc3-5b14-a87f-cae68c579826.html",
-     "shocks": [
-      [
-       "zone",
-       [
-        39.69,
-        54.63,
-        70
-       ],
-       0.65
-      ]
+      "Jizan",
+      "Saudi Aramco Jazan Refinery",
+      "Shuqaiq Steam Power Plant",
+      "Jizan Central power plant",
+      "Jizan IGCC power plant"
      ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         39.69,
-         54.63,
-         15
-        ],
-        0.25
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         39.69,
-         54.63,
-         70
-        ],
-        0.65
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         39.69,
-         54.63,
-         130
-        ],
-        0.9
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, TNK-BP Ryazan Refinery, is hit, 25% damage within 15 km.",
-      "cur": "As reported: 4 sites within 70 km, 65% damage.",
-      "esc": "Spreads to 130 km, 90% damage, reaching 1 more site (Shatura GRES power station)."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      39.69,
-      54.63
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Ryazan, Ryazanskaya Oblast', Russia",
-     "t": "2026-10-13T00:00:00Z",
-     "z": 130.6,
-     "matched": [
-      "TNK-BP Ryazan Refinery",
-      "Novo-Ryazan power station",
-      "Ryazanskaya GRES power station",
-      "Ryazanskaya GRES power station"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Fighting near Sanaa",
-     "why": "Sanaa (≈2.0 M people) within 25 km. In the news: Yemen fighting expands as Houthis attack Saudi airport what to know.",
-     "url": "https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know",
-     "shocks": [
-      [
-       "zone",
-       [
-        44.21,
-        15.35,
-        25
-       ],
-       0.7
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         44.21,
-         15.35,
-         10
-        ],
-        0.3
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         44.21,
-         15.35,
-         25
-        ],
-        0.7
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         44.21,
-         15.35,
-         45
-        ],
-        0.95
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Sanaa, is hit, 30% damage within 10 km.",
-      "cur": "As reported: 1 site within 25 km, 70% damage.",
-      "esc": "Spreads to 45 km, 95% damage."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      44.21,
-      15.35
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Sanaa, Sana', Yemen",
-     "t": "2026-10-10T00:00:00Z",
-     "z": 148.9,
-     "matched": [
-      "Sanaa"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Missile strikes near Voronezh",
-     "why": "Novovoronezh (1.9 GW, nuclear) within 45 km. In the news: Ukraine says missile strike destroyed Russian warplanes at Voronezh airfield.",
-     "url": "https://www.themoscowtimes.com/2026/10/15/ukraine-says-missile-strike-destroyed-6-russian-warplanes-at-voronezh-airfield-a93991",
-     "shocks": [
-      [
-       "zone",
-       [
-        39.19,
-        51.66,
-        45
-       ],
-       0.65
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         39.19,
-         51.66,
-         45
-        ],
-        0.25
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         39.19,
-         51.66,
-         45
-        ],
-        0.65
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         39.19,
-         51.66,
-         85
-        ],
-        0.9
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Novovoronezh, is hit, 25% damage within 45 km.",
-      "cur": "As reported: 1 site within 45 km, 65% damage.",
-      "esc": "Spreads to 85 km, 90% damage."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      39.19,
-      51.66
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Voronezh, Russia",
-     "t": "2026-10-15T00:00:00Z",
-     "z": 126.2,
-     "matched": [
-      "Novovoronezh"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Missile strikes near Aden",
-     "why": "ARC Aden Refinery, Aden (oil port) and Aden (≈1.0 M people) within 25 km. In the news: Houthis launch missile attack on Yemen presidential palace in Aden.",
-     "url": "https://arynews.tv/houthis-launch-missile-attack-on-yemen-presidential-palace-in-aden",
-     "shocks": [
-      [
-       "zone",
-       [
-        45.01,
-        12.78,
-        25
-       ],
-       0.7
-      ],
-      [
-       "cable",
-       "aden-yemen",
-       1
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         45.01,
-         12.78,
-         10
-        ],
-        0.3
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         45.01,
-         12.78,
-         25
-        ],
-        0.7
-       ],
-       [
-        "cable",
-        "aden-yemen",
-        1
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         45.01,
-         12.78,
-         45
-        ],
-        0.95
-       ],
-       [
-        "cable",
-        "aden-yemen",
-        1
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Aden, is hit, 30% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 70% damage. Nearby cables cut.",
-      "esc": "Spreads to 45 km, 95% damage. Nearby cables cut."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      45.01,
-      12.78
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Aden, Yemen",
-     "t": "2026-10-15T00:00:00Z",
-     "z": 44.8,
-     "matched": [
-      "Aden",
-      "ARC Aden Refinery",
-      "Aden",
-      "Aden, Yemen"
-     ]
+     "view": "warinfra"
     }
    ]
   },
@@ -1802,243 +784,23 @@
    "items": [
     {
      "cat": "conflict",
-     "label": "Attacks near Riyadh",
-     "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh 7 power plant (1.3 GW, gas) and 6 more within 65 km. In the news: Killed attack Riyadh airport Saudi authorities.",
-     "url": "https://www.dunfermlinepress.com/news/national/26625812.12-killed-attack-riyadh-airport---saudi-authorities/",
+     "label": "Drone strikes near Benghazi",
+     "why": "North Benghazi power station (1.7 GW, gas) and Banghazi (≈1.2 M people) within 25 km. In the news: 2 Libyan naval personnel die from wounds sustained in Benghazi port drone attack.",
+     "url": "http://www.thegazette.com/news/world/ukrainian-drones-hit-a-russian-warship-at-a-naval-base-in-libya-zelenskyy-says/article_9e5afefc-2362-55cb-b55f-a2d1672ed349.html",
      "shocks": [
       [
        "zone",
        [
-        46.77,
-        24.64,
-        65
-       ],
-       0.85
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         15
-        ],
-        0.35
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         65
-        ],
-        0.85
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         46.77,
-         24.64,
-         120
-        ],
-        1.0
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Riyadh, is hit, 35% damage within 15 km.",
-      "cur": "As reported: 9 sites within 65 km, 85% damage.",
-      "esc": "Spreads to 120 km, 100% damage, reaching 3 more sites (Jafurah Cogeneration power plant, Riyadh City-13 power station …)."
-     },
-     "trend": "rising",
-     "likely": "esc",
-     "at": [
-      46.77,
-      24.64
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Riyadh, Saudi Arabia",
-     "t": "2026-10-10T00:00:00Z",
-     "z": 997.1,
-     "matched": [
-      "Saudi Aramco Riyadh Refinery",
-      "Riyadh 5 power plant",
-      "Riyadh 7 power plant",
-      "Riyadh PP11 power station",
-      "Riyadh 8 power plant",
-      "Riyadh 10 power plant",
-      "Riyadh 9 power plant",
-      "Riyadh City-14 power station"
-     ]
-    },
-    {
-     "cat": "storm",
-     "label": "Hurricane Simon",
-     "why": "Manzanillo (Manuel Álvarez Moreno) power station, Manzanillo, Manzanillo (Mexico) LNG Terminal within 150 km; winds up to 135 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/ep2026.tcw",
-     "shocks": [
-      [
-       "zone",
-       [
-        -105,
-        18.4,
-        150
-       ],
-       0.7
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         90
-        ],
-        0.35
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         150
-        ],
-        0.7
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -105,
-         18.4,
-         200
-        ],
-        0.95
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 35% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 70% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 95% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -105,
-      18.4
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Hurricane Simon",
-     "t": "2026-10-11T06:00:00Z",
-     "z": 135.0,
-     "matched": [
-      "Manzanillo (Manuel Álvarez Moreno) power station",
-      "Manzanillo",
-      "Manzanillo (Mexico) LNG Terminal"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire in Indonesia",
-     "why": "Pertamina Plaju Refinery within 30 km; about 7,295 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032521",
-     "shocks": [
-      [
-       "zone",
-       [
-        105.06,
-        -3.07,
-        15
-       ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         105.06,
-         -3.07,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         105.06,
-         -3.07,
-         15
-        ],
-        0.3
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         105.06,
-         -3.07,
-         25
-        ],
-        0.55
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      105.06,
-      -3.07
-     ],
-     "months": [
-      "2026-09"
-     ],
-     "place": "Wildfire in Indonesia",
-     "t": "2026-09-24T19:00:00Z",
-     "z": 7.295,
-     "matched": [
-      "Pertamina Plaju Refinery"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Strikes near Kyiv",
-     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Russian strikes Ukrainian cities kill least attack Kyiv saw coming.",
-     "url": "https://www.penarthtimes.co.uk/news/national/26615429.russian-strikes-ukrainian-cities-kill-least-21-attack-kyiv-saw-coming/",
-     "shocks": [
-      [
-       "zone",
-       [
-        30.52,
-        50.44,
+        20.07,
+        32.11,
         25
        ],
-       0.6
+       0.65
+      ],
+      [
+       "cable",
+       "benghazi-libya",
+       1
       ]
      ],
      "levels": {
@@ -2046,8 +808,8 @@
        [
         "zone",
         [
-         30.52,
-         50.44,
+         20.07,
+         32.11,
          10
         ],
         0.25
@@ -2057,62 +819,73 @@
        [
         "zone",
         [
-         30.52,
-         50.44,
+         20.07,
+         32.11,
          25
         ],
-        0.6
+        0.65
+       ],
+       [
+        "cable",
+        "benghazi-libya",
+        1
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         30.52,
-         50.44,
+         20.07,
+         32.11,
          45
         ],
-        0.85
+        0.9
+       ],
+       [
+        "cable",
+        "benghazi-libya",
+        1
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Kyiv, is hit, 25% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 60% damage.",
-      "esc": "Spreads to 45 km, 85% damage."
+      "de": "Calms down: only the nearest site, Banghazi, is hit, 25% damage within 10 km.",
+      "cur": "As reported: 2 sites within 25 km, 65% damage. Nearby cables cut.",
+      "esc": "Spreads to 45 km, 90% damage. Nearby cables cut."
      },
      "trend": "easing",
      "likely": "de",
      "at": [
-      30.52,
-      50.44
+      20.07,
+      32.11
      ],
      "months": [
-      "2026-10"
+      "2026-11"
      ],
-     "place": "Kyiv, Ukraine",
-     "t": "2026-10-07T00:00:00Z",
-     "z": 335.1,
+     "place": "Benghazi, Banghazi, Libya",
+     "t": "2026-11-23T00:00:00Z",
+     "z": 364.8,
      "matched": [
-      "Kyiv CHP-5 power station",
-      "Kiev",
-      "Kyiv"
-     ]
+      "North Benghazi power station",
+      "Banghazi",
+      "Benghazi, Libya"
+     ],
+     "view": "cablesnavy"
     },
     {
-     "cat": "storm",
-     "label": "Super Typhoon Surigae",
-     "why": "Nakagusuku, Kin power station, Kin Wan and more within 150 km; winds up to 125 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/wp2526.tcw",
+     "cat": "fire",
+     "label": "Wildfire in India",
+     "why": "Parichha power station within 30 km; about 14,188 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033959",
      "shocks": [
       [
        "zone",
        [
-        129.1,
-        25.9,
-        150
+        78.89,
+        25.72,
+        25
        ],
-       0.7
+       0.3
       ]
      ],
      "levels": {
@@ -2120,75 +893,144 @@
        [
         "zone",
         [
-         129.1,
-         25.9,
-         90
+         78.89,
+         25.72,
+         15
         ],
-        0.35
+        0.15
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         129.1,
-         25.9,
-         150
+         78.89,
+         25.72,
+         25
         ],
-        0.7
+        0.3
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         129.1,
-         25.9,
-         200
+         78.89,
+         25.72,
+         40
         ],
-        0.95
+        0.55
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 35% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 70% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 95% damage."
+      "de": "Lighter than feared: 15 km around the fire, 15% damage, repaired fast.",
+      "cur": "As reported: 25 km around the fire, 30% damage.",
+      "esc": "Worse: wind drives the fire further, to 40 km at 55% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      129.1,
-      25.9
+      78.89,
+      25.72
      ],
      "months": [
-      "2026-09"
+      "2026-11"
      ],
-     "place": "Super Typhoon Surigae",
-     "t": "2026-09-27T12:00:00Z",
-     "z": 125.0,
+     "place": "Wildfire in India",
+     "t": "2026-11-12T19:00:00Z",
+     "z": 14.188,
      "matched": [
-      "Nakagusuku",
-      "Kin power station",
-      "Kin Wan",
-      "Gushikawa power station",
-      "Yoshinoura LNG Terminal",
-      "Nishihara",
-      "Yoshinoura thermal power plant",
-      "Nakagusuku LNG Terminal"
-     ]
+      "Parichha power station"
+     ],
+     "view": "fire"
     },
     {
-     "cat": "fire",
-     "label": "Wildfire in Zimbabwe",
-     "why": "Hwange power station within 30 km; about 6,260 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032462",
+     "cat": "conflict",
+     "label": "Strikes near Kyiv",
+     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Attacks in Kyiv and Kharkiv kill 14 people as Russia intensifies city strikes.",
+     "url": "https://www.asianimage.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/",
      "shocks": [
       [
        "zone",
        [
-        26.58,
-        -18.59,
+        30.52,
+        50.45,
+        25
+       ],
+       0.55
+      ]
+     ],
+     "levels": {
+      "de": [
+       [
+        "zone",
+        [
+         30.52,
+         50.45,
+         10
+        ],
+        0.2
+       ]
+      ],
+      "cur": [
+       [
+        "zone",
+        [
+         30.52,
+         50.45,
+         25
+        ],
+        0.55
+       ]
+      ],
+      "esc": [
+       [
+        "zone",
+        [
+         30.52,
+         50.45,
+         45
+        ],
+        0.8
+       ]
+      ]
+     },
+     "lv": {
+      "de": "Calms down: only the nearest site, Kyiv, is hit, 20% damage within 10 km.",
+      "cur": "As reported: 3 sites within 25 km, 55% damage.",
+      "esc": "Spreads to 45 km, 80% damage."
+     },
+     "trend": "easing",
+     "likely": "de",
+     "at": [
+      30.52,
+      50.45
+     ],
+     "months": [
+      "2026-12"
+     ],
+     "place": "Kyiv, Kyiv City, Ukraine",
+     "t": "2026-12-02T00:00:00Z",
+     "z": 292.7,
+     "matched": [
+      "Kyiv CHP-5 power station",
+      "Kiev",
+      "Kyiv"
+     ],
+     "view": "warinfra"
+    },
+    {
+     "cat": "fire",
+     "label": "Wildfire in India",
+     "why": "Parichha power station within 30 km; about 5,669 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033944",
+     "shocks": [
+      [
+       "zone",
+       [
+        78.9,
+        25.73,
         15
        ],
        0.3
@@ -2199,8 +1041,8 @@
        [
         "zone",
         [
-         26.58,
-         -18.59,
+         78.9,
+         25.73,
          10
         ],
         0.15
@@ -2210,8 +1052,8 @@
        [
         "zone",
         [
-         26.58,
-         -18.59,
+         78.9,
+         25.73,
          15
         ],
         0.3
@@ -2221,8 +1063,8 @@
        [
         "zone",
         [
-         26.58,
-         -18.59,
+         78.9,
+         25.73,
          25
         ],
         0.55
@@ -2237,33 +1079,44 @@
      "trend": "steady",
      "likely": "cur",
      "at": [
-      26.58,
-      -18.59
+      78.9,
+      25.73
      ],
      "months": [
-      "2026-09"
+      "2026-11"
      ],
-     "place": "Wildfire in Zimbabwe",
-     "t": "2026-09-25T19:00:00Z",
-     "z": 6.26,
+     "place": "Wildfire in India",
+     "t": "2026-11-12T19:00:00Z",
+     "z": 5.669,
      "matched": [
-      "Hwange power station"
-     ]
+      "Parichha power station"
+     ],
+     "view": "fire"
     },
     {
      "cat": "conflict",
-     "label": "Missile strikes near Balakovo",
-     "why": "Saratovskaya HPP (1.4 GW, hydro), Balakovo CHP-4 power station (0.4 GW, gas) and Balakovo NPP (4.0 GW, nuclear) within 25 km. In the news: Putin defies trumps Ukraine ceasefire as Russian missiles hit power grid and American businesses.",
-     "url": "https://finchannel.com/putin-defies-trumps-ukraine-ceasefire-as-russian-missiles-hit-power-grid-and-american-businesses/138155/americas/white-house-en/2026/10/",
+     "label": "Attacks near Khasab",
+     "why": "Mina Saqr (oil port), Hulaylah Oil Terminal and Al Nakheel power station (0.4 GW, gas) within 55 km. In the news: Strait of Hormuz attack: LPG tanker carrying 24 Indian seafarers targeted; all 25 crew safe.",
+     "url": "https://economictimes.indiatimes.com/nri/latest-updates/strait-of-hormuz-attack-lpg-tanker-carrying-24-indian-seafarers-targeted-all-25-crew-safe/articleshow/135916183.cms",
      "shocks": [
       [
        "zone",
        [
-        47.8,
-        52.03,
-        25
+        56.25,
+        26.18,
+        55
        ],
-       0.7
+       0.65
+      ],
+      [
+       "cable",
+       "khasab-oman",
+       1
+      ],
+      [
+       "choke",
+       "hormuz",
+       0.5
       ]
      ],
      "levels": {
@@ -2271,84 +1124,15 @@
        [
         "zone",
         [
-         47.8,
-         52.03,
-         10
+         56.25,
+         26.18,
+         35
         ],
-        0.3
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         47.8,
-         52.03,
-         25
-        ],
-        0.7
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         47.8,
-         52.03,
-         45
-        ],
-        0.95
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Saratovskaya HPP, is hit, 30% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 70% damage.",
-      "esc": "Spreads to 45 km, 95% damage."
-     },
-     "trend": "easing",
-     "likely": "de",
-     "at": [
-      47.8,
-      52.03
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Balakovo, Saratovskaya Oblast', Russia",
-     "t": "2026-10-14T00:00:00Z",
-     "z": 177.6,
-     "matched": [
-      "Saratovskaya HPP",
-      "Balakovo CHP-4 power station",
-      "Balakovo NPP"
-     ]
-    },
-    {
-     "cat": "storm",
-     "label": "Tropical Cyclone 01B",
-     "why": "Vishakhapatnam, HPCL Visakh Refinery, Vishakhapatnam (city) and more within 150 km; winds up to 45 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/io0126.tcw",
-     "shocks": [
-      [
-       "zone",
-       [
-        84,
-        17.8,
-        150
+        0.25
        ],
-       0.2
-      ]
-     ],
-     "levels": {
-      "de": [
        [
-        "zone",
-        [
-         84,
-         17.8,
-         90
-        ],
+        "choke",
+        "hormuz",
         0.1
        ]
       ],
@@ -2356,134 +1140,82 @@
        [
         "zone",
         [
-         84,
-         17.8,
-         150
+         56.25,
+         26.18,
+         55
         ],
-        0.2
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         84,
-         17.8,
-         200
-        ],
-        0.45
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 10% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 20% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 45% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      84,
-      17.8
-     ],
-     "months": [
-      "2026-09"
-     ],
-     "place": "Tropical Cyclone 01B",
-     "t": "2026-09-23T12:00:00Z",
-     "z": 45.0,
-     "matched": [
-      "Vishakhapatnam",
-      "HPCL Visakh Refinery",
-      "Vishakhapatnam (city)",
-      "Vizag Steel Plant power station",
-      "Vizag Thermal Power Plant",
-      "Simhadri power station"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire in United States",
-     "why": "[Field not stated] - Denbury Onshore, (Offshore) Oil Asset (Texas, United States) within 30 km; about 5,038 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032281",
-     "shocks": [
-      [
-       "zone",
-       [
-        -94.34,
-        29.59,
-        15
+        0.65
        ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
        [
-        "zone",
-        [
-         -94.34,
-         29.59,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
+        "cable",
+        "khasab-oman",
+        1
+       ],
        [
-        "zone",
-        [
-         -94.34,
-         29.59,
-         15
-        ],
-        0.3
+        "choke",
+        "hormuz",
+        0.5
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         -94.34,
-         29.59,
-         25
+         56.25,
+         26.18,
+         100
         ],
-        0.55
+        0.9
+       ],
+       [
+        "cable",
+        "khasab-oman",
+        1
+       ],
+       [
+        "choke",
+        "hormuz",
+        1
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
+      "de": "Calms down: only the nearest site, Mina Saqr, is hit, 25% damage within 35 km. Ships keep using Strait of Hormuz, a few divert.",
+      "cur": "As reported: 3 sites within 55 km, 65% damage. Half the traffic avoids Strait of Hormuz, cables at risk.",
+      "esc": "Spreads to 100 km, 90% damage, reaching 6 more sites (Umm Al Qaywayn, Qeshm (Ghadir) power station …). Strait of Hormuz closes and cables are cut."
      },
-     "trend": "steady",
-     "likely": "cur",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      -94.34,
-      29.59
+      56.25,
+      26.18
      ],
      "months": [
-      "2026-09"
+      "2026-11"
      ],
-     "place": "Wildfire in United States",
-     "t": "2026-09-19T19:00:00Z",
-     "z": 5.038,
+     "place": "Khasab, Musandam, Oman",
+     "t": "2026-11-17T00:00:00Z",
+     "z": 271.7,
      "matched": [
-      "[Field not stated] - Denbury Onshore, (Offshore) Oil Asset (Texas, United States)"
-     ]
+      "Mina Saqr",
+      "Hulaylah Oil Terminal",
+      "Al Nakheel power station",
+      "Khasab, Oman",
+      "Strait of Hormuz"
+     ],
+     "view": "cablesnavy"
     },
     {
      "cat": "conflict",
-     "label": "Drone strikes near Mecca",
-     "why": "Makkah 2 power plant (0.3 GW, oil), Jeddah PP3 power plant (1.3 GW, oil), Jeddah South power plant (2.6 GW, oil) and 1 more within 75 km. In the news: Saudi led coalition says it destroys Houthi drone south of Mecca.",
-     "url": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-says-it-destroys-houthi-drone-south-of-mecca/articleshow/134275846.cms",
+     "label": "Missile strikes near Sea of Japan",
+     "why": "Hunchun power station (0.7 GW, coal) within 75 km. In the news: North Korean ballistic missile flies about 800 km toward Sea of Japan.",
+     "url": "https://www.azernews.az/region/268934.html",
      "shocks": [
       [
        "zone",
        [
-        39.83,
-        21.43,
+        130.28,
+        42.26,
         75
        ],
        0.7
@@ -2494,9 +1226,9 @@
        [
         "zone",
         [
-         39.83,
-         21.43,
-         10
+         130.28,
+         42.26,
+         75
         ],
         0.3
        ]
@@ -2505,8 +1237,8 @@
        [
         "zone",
         [
-         39.83,
-         21.43,
+         130.28,
+         42.26,
          75
         ],
         0.7
@@ -2516,8 +1248,8 @@
        [
         "zone",
         [
-         39.83,
-         21.43,
+         130.28,
+         42.26,
          135
         ],
         0.95
@@ -2525,43 +1257,41 @@
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Makkah, is hit, 30% damage within 10 km.",
-      "cur": "As reported: 4 sites within 75 km, 70% damage.",
-      "esc": "Spreads to 135 km, 95% damage, reaching 3 more sites (Saudi Aramco Jeddah Refinery, Shuaiba SWCC power plant …)."
+      "de": "Calms down: only the nearest site, Hunchun power station, is hit, 30% damage within 75 km.",
+      "cur": "As reported: 1 site within 75 km, 70% damage.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 2 more sites (Longhua Yanji power station, The March 17th  Power Plant)."
      },
-     "trend": "steady",
-     "likely": "cur",
+     "trend": "rising",
+     "likely": "esc",
      "at": [
-      39.83,
-      21.43
+      130.28,
+      42.26
      ],
      "months": [
-      "2026-09"
+      "2026-12"
      ],
-     "place": "Mecca, Makkah, Saudi Arabia",
-     "t": "2026-09-16T00:00:00Z",
-     "z": 233.3,
+     "place": "Sea of Japan, off Rajin",
+     "t": "2026-12-09T00:00:00Z",
+     "z": 54.7,
      "matched": [
-      "Makkah 2 power plant",
-      "Jeddah PP3 power plant",
-      "Jeddah South power plant",
-      "Makkah"
-     ]
+      "Hunchun power station"
+     ],
+     "view": "warinfra"
     },
     {
-     "cat": "storm",
-     "label": "Hurricane Isaias",
-     "why": "McWilliams power station, Gulf Clean Energy Center, Pensacola and more within 150 km; winds up to 80 knots (NASA EONET).",
-     "url": "https://www.nhc.noaa.gov/archive/2026/ISAIAS.shtml",
+     "cat": "conflict",
+     "label": "Drone strikes near Lipowiec",
+     "why": "Dębowiec Śląski Gas Field (Poland) +1 (oil/gas field), Porąbka-Żar (0.5 GW, hydro), Laziska power station (0.9 GW, coal) and 6 more within 75 km. In the news: Poland discovers debris from Russian missiles and jet-powered drone.",
+     "url": "https://en.apa.az/europe/poland-discovers-debris-from-russian-missiles-and-jet-powered-drone-537466",
      "shocks": [
       [
        "zone",
        [
-        -86.5,
-        30.8,
-        150
+        19.05,
+        49.88,
+        75
        ],
-       0.35
+       0.7
       ]
      ],
      "levels": {
@@ -2569,151 +1299,77 @@
        [
         "zone",
         [
-         -86.5,
-         30.8,
-         90
-        ],
-        0.2
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -86.5,
-         30.8,
-         150
-        ],
-        0.35
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -86.5,
-         30.8,
-         200
-        ],
-        0.6
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -86.5,
-      30.8
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Hurricane Isaias",
-     "t": "2026-10-10T03:00:00Z",
-     "z": 80.0,
-     "matched": [
-      "McWilliams power station",
-      "Gulf Clean Energy Center",
-      "Pensacola",
-      "Goodway Refining Atmore Refinery",
-      "Lansing Smith Generating Plant",
-      "Joseph M Farley",
-      "Barry Steam Plant",
-      "Barry Steam Plant"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire in China",
-     "why": "Jinneng Guojin power station, Shanxi Guofeng power station, Jiexiu Chongguang power station and more within 30 km; about 6,298 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032580",
-     "shocks": [
-      [
-       "zone",
-       [
-        111.93,
-        37.26,
-        15
-       ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         111.93,
-         37.26,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         111.93,
-         37.26,
-         15
+         19.05,
+         49.88,
+         25
         ],
         0.3
        ]
       ],
+      "cur": [
+       [
+        "zone",
+        [
+         19.05,
+         49.88,
+         75
+        ],
+        0.7
+       ]
+      ],
       "esc": [
        [
         "zone",
         [
-         111.93,
-         37.26,
-         25
+         19.05,
+         49.88,
+         135
         ],
-        0.55
+        0.95
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
+      "de": "Calms down: only the nearest site, Porąbka-Żar, is hit, 30% damage within 25 km.",
+      "cur": "As reported: 9 sites within 75 km, 70% damage.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 3 more sites (Rylowa Gas Field (Poland) +1, Cierny Vah Pumped Storage Hydroelectric Power Plant Slovakia …)."
      },
-     "trend": "steady",
-     "likely": "cur",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      111.93,
-      37.26
+      19.05,
+      49.88
      ],
      "months": [
-      "2026-09"
+      "2026-11"
      ],
-     "place": "Wildfire in China",
-     "t": "2026-09-25T19:00:00Z",
-     "z": 6.298,
+     "place": "Lipowiec, Slaskie, Poland",
+     "t": "2026-11-20T00:00:00Z",
+     "z": 166.3,
      "matched": [
-      "Jinneng Guojin power station",
-      "Shanxi Guofeng power station",
-      "Jiexiu Chongguang power station",
-      "Xiaoyi Xinyang power station"
-     ]
+      "Dębowiec Śląski Gas Field (Poland) +1",
+      "Porąbka-Żar",
+      "Laziska power station",
+      "Jaworzno power station",
+      "Siersza power station",
+      "Rybnik power station",
+      "Lagisza power station",
+      "Skawina power station"
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "conflict",
-     "label": "Attacks near Ryazan",
-     "why": "TNK-BP Ryazan Refinery, Novo-Ryazan power station (0.3 GW, gas), Ryazanskaya GRES power station (1.9 GW, gas) and 1 more within 70 km. In the news: Ukraine resumes attacks on Russian oil refineries officials say after brief truce.",
-     "url": "https://www.mankatofreepress.com/news/business/ukraine-resumes-attacks-on-russian-oil-refineries-officials-say-after-brief-truce/article_561af0fd-3dc3-5b14-a87f-cae68c579826.html",
+     "label": "Strikes near Gaza",
+     "why": "Paz Oil Ashdod Refinery, Ashqelon (oil port), Ashdod (oil port) and 8 more within 60 km. In the news: Israeli strike kills Hamas' military chief and 3 others in Gaza.",
+     "url": "https://www.nvdaily.com/associated_press_national/israeli-strike-kills-hamas-military-chief-in-gaza/article_d6d78544-c9f8-5b4a-9daa-b7548622bb7f.html",
      "shocks": [
       [
        "zone",
        [
-        39.69,
-        54.63,
-        70
+        34.37,
+        31.42,
+        60
        ],
        0.65
       ]
@@ -2723,9 +1379,9 @@
        [
         "zone",
         [
-         39.69,
-         54.63,
-         15
+         34.37,
+         31.42,
+         35
         ],
         0.25
        ]
@@ -2734,9 +1390,9 @@
        [
         "zone",
         [
-         39.69,
-         54.63,
-         70
+         34.37,
+         31.42,
+         60
         ],
         0.65
        ]
@@ -2745,52 +1401,58 @@
        [
         "zone",
         [
-         39.69,
-         54.63,
-         130
+         34.37,
+         31.42,
+         110
         ],
         0.9
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, TNK-BP Ryazan Refinery, is hit, 25% damage within 15 km.",
-      "cur": "As reported: 4 sites within 70 km, 65% damage.",
-      "esc": "Spreads to 130 km, 90% damage, reaching 1 more site (Shatura GRES power station)."
+      "de": "Calms down: only the nearest site, Dorad power station, is hit, 25% damage within 35 km.",
+      "cur": "As reported: 11 sites within 60 km, 65% damage.",
+      "esc": "Spreads to 110 km, 90% damage, reaching 2 more sites (Gezer power station, Rotem OPC power station)."
      },
-     "trend": "rising",
-     "likely": "esc",
+     "trend": "steady",
+     "likely": "cur",
      "at": [
-      39.69,
-      54.63
+      34.37,
+      31.42
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Ryazan, Ryazanskaya Oblast', Russia",
-     "t": "2026-10-13T00:00:00Z",
-     "z": 130.6,
+     "place": "Gaza, Palestinian Territory",
+     "t": "2026-12-06T00:00:00Z",
+     "z": 70.3,
      "matched": [
-      "TNK-BP Ryazan Refinery",
-      "Novo-Ryazan power station",
-      "Ryazanskaya GRES power station",
-      "Ryazanskaya GRES power station"
-     ]
+      "Ashqelon",
+      "Ashdod",
+      "Paz Oil Ashdod Refinery",
+      "Al Arish",
+      "Dorad power station",
+      "Zomet power station",
+      "Be'er Tuvia power station",
+      "Ramat Hovav power station",
+      "Ashkelon, Israel"
+     ],
+     "view": "warinfra"
     },
     {
-     "cat": "storm",
-     "label": "Hurricane Polo",
-     "why": "Guaymas, Carlos Rodríguez Rivero power station, Empalme II power station and more within 150 km; winds up to 65 knots (NASA EONET).",
-     "url": "https://science.nasa.gov/earth/earth-observatory/explosive-intensification-for-hurricane-polo/",
+     "cat": "conflict",
+     "label": "Strikes near Riyadh",
+     "why": "Saudi Aramco Riyadh Refinery, Riyadh 5 power plant (0.6 GW, oil), Riyadh PP11 power station (1.8 GW, gas) and 6 more within 60 km. In the news: Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Dominican Republic Post - Caribbea…",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/oil-little-changed-on-supply-glut-fears-1036834401",
      "shocks": [
       [
        "zone",
        [
-        -111.5,
-        26.9,
-        150
+        46.72,
+        24.69,
+        60
        ],
-       0.35
+       0.55
       ]
      ],
      "levels": {
@@ -2798,9 +1460,9 @@
        [
         "zone",
         [
-         -111.5,
-         26.9,
-         90
+         46.72,
+         24.69,
+         10
         ],
         0.2
        ]
@@ -2809,150 +1471,68 @@
        [
         "zone",
         [
-         -111.5,
-         26.9,
-         150
-        ],
-        0.35
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -111.5,
-         26.9,
-         200
-        ],
-        0.6
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -111.5,
-      26.9
-     ],
-     "months": [
-      "2026-09"
-     ],
-     "place": "Hurricane Polo",
-     "t": "2026-09-29T12:00:00Z",
-     "z": 65.0,
-     "matched": [
-      "Guaymas",
-      "Carlos Rodríguez Rivero power station",
-      "Empalme II power station",
-      "Empalme I power station"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire Mud Bayou, Chambers, Texas",
-     "why": "[Field not stated] - Denbury Onshore, (Offshore) Oil Asset (Texas, United States) within 30 km; about 3,935 hectares burnt (NASA EONET).",
-     "url": "https://irwin.doi.gov/observer/incidents/2026-TXMCR-000389",
-     "shocks": [
-      [
-       "zone",
-       [
-        -94.37,
-        29.57,
-        15
-       ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -94.37,
-         29.57,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -94.37,
-         29.57,
-         15
-        ],
-        0.3
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -94.37,
-         29.57,
-         25
+         46.72,
+         24.69,
+         60
         ],
         0.55
        ]
+      ],
+      "esc": [
+       [
+        "zone",
+        [
+         46.72,
+         24.69,
+         110
+        ],
+        0.8
+       ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
+      "de": "Calms down: only the nearest site, Riyadh 5 power plant, is hit, 20% damage within 10 km.",
+      "cur": "As reported: 9 sites within 60 km, 55% damage.",
+      "esc": "Spreads to 110 km, 80% damage, reaching 1 more site (Jafurah Cogeneration power plant)."
      },
-     "trend": "steady",
-     "likely": "cur",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      -94.37,
-      29.57
+      46.72,
+      24.69
      ],
      "months": [
-      "2026-09"
+      "2026-12"
      ],
-     "place": "Wildfire Mud Bayou, Chambers, Texas",
-     "t": "2026-09-19T23:01:00Z",
-     "z": 3.935385,
+     "place": "Riyadh, Riyadh Region, Saudi Arabia",
+     "t": "2026-12-09T00:00:00Z",
+     "z": 55.1,
      "matched": [
-      "[Field not stated] - Denbury Onshore, (Offshore) Oil Asset (Texas, United States)"
-     ]
+      "Saudi Aramco Riyadh Refinery",
+      "Riyadh 5 power plant",
+      "Riyadh PP11 power station",
+      "Riyadh 8 power plant",
+      "Riyadh 7 power plant",
+      "Riyadh 10 power plant",
+      "Riyadh 9 power plant",
+      "Riyadh City-14 power station"
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "conflict",
-     "label": "Missile strikes near Dhahran",
-     "why": "Saudi Aramco Ras Tanura Refinery, Bahrain Petroleum Company Refinery, Bahrain Hidd FLNG Terminal and 22 more within 75 km. In the news: Saudi aramco in Houthi crosshairs as missile attacks threaten Kingdoms energy hub.",
-     "url": "https://www.geo.tv/latest/686388-saudi-aramco-in-houthi-crosshairs-as-missile-attacks-threaten-kingdoms-energy-hub",
+     "label": "Attacks near Farasan",
+     "why": "Saudi Aramco Jazan Refinery, Jizan (oil port), Shuqaiq Steam Power Plant (2.6 GW, oil) and 2 more within 75 km. In the news: Saudi Arabia accuses Houthis of port attack, and other Mideast news.",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
      "shocks": [
       [
        "zone",
        [
-        50.14,
-        26.3,
+        42.12,
+        16.7,
         75
        ],
        0.7
-      ],
-      [
-       "cable",
-       "al-khobar-saudi-arabia",
-       1
-      ],
-      [
-       "cable",
-       "amwaj-island-bahrain",
-       1
-      ],
-      [
-       "cable",
-       "manama-bahrain",
-       1
       ]
      ],
      "levels": {
@@ -2960,9 +1540,9 @@
        [
         "zone",
         [
-         50.14,
-         26.3,
-         15
+         42.12,
+         16.7,
+         50
         ],
         0.3
        ]
@@ -2971,383 +1551,50 @@
        [
         "zone",
         [
-         50.14,
-         26.3,
+         42.12,
+         16.7,
          75
         ],
         0.7
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         50.14,
-         26.3,
+         42.12,
+         16.7,
          135
         ],
         0.95
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Al Dammam power plant, is hit, 30% damage within 15 km.",
-      "cur": "As reported: 25 sites within 75 km, 70% damage. Nearby cables cut.",
-      "esc": "Spreads to 135 km, 95% damage, reaching 11 more sites (Ain dar Oil Field (Saudi Arabia), SATORP Saudi Aramco Total Jubail Refinery …). Nearby cables cut."
+      "de": "Calms down: only the nearest site, Jizan, is hit, 30% damage within 50 km.",
+      "cur": "As reported: 5 sites within 75 km, 70% damage.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 1 more site (Shuqaiq 2 Independent Water and Power Project)."
      },
-     "trend": "rising",
-     "likely": "esc",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      50.14,
-      26.3
+      42.12,
+      16.7
      ],
      "months": [
-      "2026-10"
+      "2026-12"
      ],
-     "place": "Dhahran, Ash Sharqiyah, Saudi Arabia",
-     "t": "2026-10-13T00:00:00Z",
-     "z": 219.6,
+     "place": "Farasan, Jizan, Saudi Arabia",
+     "t": "2026-12-05T00:00:00Z",
+     "z": 50.9,
      "matched": [
-      "Ras  Tannurah",
-      "Abqaiq Oil Field (Saudi Arabia)",
-      "Saudi Aramco Ras Tanura Refinery",
-      "Qatif Oil Field (Saudi Arabia)",
-      "Khuff Gas Field (Bahrain)",
-      "Bahrain Petroleum Company Refinery",
-      "Sitrah",
-      "Bahrain Hidd FLNG Terminal",
-      "Al Khobar, Saudi Arabia",
-      "Amwaj Island, Bahrain",
-      "Manama, Bahrain"
-     ]
-    },
-    {
-     "cat": "storm",
-     "label": "Cyclone Rachel",
-     "why": "Costa Azul LNG Terminal — Import Terminal, Baja California III power station, Presidente Juárez power station and more within 150 km; winds up to 50 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/ep1826.tcw",
-     "shocks": [
-      [
-       "zone",
-       [
-        -116.3,
-        31.8,
-        150
-       ],
-       0.2
-      ]
+      "Jizan",
+      "Saudi Aramco Jazan Refinery",
+      "Shuqaiq Steam Power Plant",
+      "Jizan Central power plant",
+      "Jizan IGCC power plant"
      ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         90
-        ],
-        0.1
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         150
-        ],
-        0.2
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -116.3,
-         31.8,
-         200
-        ],
-        0.45
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 10% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 20% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 45% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -116.3,
-      31.8
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Cyclone Rachel",
-     "t": "2026-10-11T06:00:00Z",
-     "z": 50.0,
-     "matched": [
-      "Costa Azul LNG Terminal — Import Terminal",
-      "Baja California III power station",
-      "Presidente Juárez power station",
-      "Rosarito",
-      "Pio Pico energy center",
-      "Otay Mesa Generating Project",
-      "Tijuana (city)",
-      "Termoelectrica de Mexicali power station"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire in Indonesia",
-     "why": "Kota Baru within 30 km; about 5,325 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032802",
-     "shocks": [
-      [
-       "zone",
-       [
-        116.26,
-        -3.46,
-        15
-       ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         116.26,
-         -3.46,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         116.26,
-         -3.46,
-         15
-        ],
-        0.3
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         116.26,
-         -3.46,
-         25
-        ],
-        0.55
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      116.26,
-      -3.46
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Wildfire in Indonesia",
-     "t": "2026-10-02T19:00:00Z",
-     "z": 5.325,
-     "matched": [
-      "Kota Baru"
-     ]
-    },
-    {
-     "cat": "conflict",
-     "label": "Drone strikes near Sofiya",
-     "why": "Bobov Dol power station (0.6 GW, coal), PSBELMEKEN (0.4 GW, hydro), PSCHAIRA GEN (0.9 GW, hydro) and 1 more within 75 km. In the news: Bulgaria searches for missing crew after drones hit more Black sea ships.",
-     "url": "https://www.arabnews.com/world/bulgaria-searches-for-missing-crew-after-drones-hit-more-black-sea-ships-3004885",
-     "shocks": [
-      [
-       "zone",
-       [
-        23.32,
-        42.68,
-        75
-       ],
-       0.6
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         23.32,
-         42.68,
-         10
-        ],
-        0.25
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         23.32,
-         42.68,
-         75
-        ],
-        0.6
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         23.32,
-         42.68,
-         135
-        ],
-        0.85
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Calms down: only the nearest site, Sofia, is hit, 25% damage within 10 km.",
-      "cur": "As reported: 4 sites within 75 km, 60% damage.",
-      "esc": "Spreads to 135 km, 85% damage, reaching 1 more site (KOZLODUY)."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      23.32,
-      42.68
-     ],
-     "months": [
-      "2026-10"
-     ],
-     "place": "Sofiya, Sofiya-Grad, Bulgaria",
-     "t": "2026-10-04T00:00:00Z",
-     "z": 129.6,
-     "matched": [
-      "Bobov Dol power station",
-      "PSBELMEKEN",
-      "PSCHAIRA GEN",
-      "Sofia"
-     ]
-    },
-    {
-     "cat": "fire",
-     "label": "Wildfire Hatch Grade, Walla Walla, Washington",
-     "why": "Ice Harbor within 30 km; about 2,025 hectares burnt (NASA EONET).",
-     "url": "https://irwin.doi.gov/observer/incidents/2026-WAWFS-000664",
-     "shocks": [
-      [
-       "zone",
-       [
-        -118.86,
-        46.03,
-        15
-       ],
-       0.3
-      ]
-     ],
-     "levels": {
-      "de": [
-       [
-        "zone",
-        [
-         -118.86,
-         46.03,
-         10
-        ],
-        0.15
-       ]
-      ],
-      "cur": [
-       [
-        "zone",
-        [
-         -118.86,
-         46.03,
-         15
-        ],
-        0.3
-       ]
-      ],
-      "esc": [
-       [
-        "zone",
-        [
-         -118.86,
-         46.03,
-         25
-        ],
-        0.55
-       ]
-      ]
-     },
-     "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
-     },
-     "trend": "steady",
-     "likely": "cur",
-     "at": [
-      -118.86,
-      46.03
-     ],
-     "months": [
-      "2026-09"
-     ],
-     "place": "Wildfire Hatch Grade, Walla Walla, Washington",
-     "t": "2026-09-29T19:50:00Z",
-     "z": 2.0250000000000004,
-     "matched": [
-      "Ice Harbor"
-     ]
+     "view": "warinfra"
     }
    ]
   },
@@ -3356,17 +1603,17 @@
     {
      "cat": "conflict",
      "label": "Strikes near Kyiv",
-     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Russian strikes Ukrainian cities kill least attack Kyiv saw coming.",
-     "url": "https://www.penarthtimes.co.uk/news/national/26615429.russian-strikes-ukrainian-cities-kill-least-21-attack-kyiv-saw-coming/",
+     "why": "Kyiv CHP-5 power station (0.7 GW, gas), Kiev (0.4 GW, hydro) and Kyiv (≈2.7 M people) within 25 km. In the news: Attacks in Kyiv and Kharkiv kill 14 people as Russia intensifies city strikes.",
+     "url": "https://www.asianimage.co.uk/news/national/26783898.attacks-kyiv-kharkiv-kill-14-people-russia-intensifies-city-strikes/",
      "shocks": [
       [
        "zone",
        [
         30.52,
-        50.44,
+        50.45,
         25
        ],
-       0.6
+       0.55
       ]
      ],
      "levels": {
@@ -3375,10 +1622,10 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          10
         ],
-        0.25
+        0.2
        ]
       ],
       "cur": [
@@ -3386,10 +1633,10 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          25
         ],
-        0.6
+        0.55
        ]
       ],
       "esc": [
@@ -3397,39 +1644,41 @@
         "zone",
         [
          30.52,
-         50.44,
+         50.45,
          45
         ],
-        0.85
+        0.8
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Kyiv, is hit, 25% damage within 10 km.",
-      "cur": "As reported: 3 sites within 25 km, 60% damage.",
-      "esc": "Spreads to 45 km, 85% damage."
+      "de": "Calms down: only the nearest site, Kyiv, is hit, 20% damage within 10 km.",
+      "cur": "As reported: 3 sites within 25 km, 55% damage.",
+      "esc": "Spreads to 45 km, 80% damage."
      },
      "trend": "easing",
      "likely": "de",
      "at": [
       30.52,
-      50.44
+      50.45
      ],
      "months": [
       "2025-11",
       "2026-06",
       "2026-08",
       "2026-09",
-      "2026-10"
+      "2026-10",
+      "2026-12"
      ],
-     "place": "Kyiv, Ukraine",
-     "t": "2026-10-07T00:00:00Z",
-     "z": 335.1,
+     "place": "Kyiv, Kyiv City, Ukraine",
+     "t": "2026-12-02T00:00:00Z",
+     "z": 292.7,
      "matched": [
       "Kyiv CHP-5 power station",
       "Kiev",
       "Kyiv"
-     ]
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "flood",
@@ -3503,7 +1752,8 @@
      "z": 40,
      "matched": [
       "Hadjret En Nouss power plant"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
@@ -3593,7 +1843,8 @@
       "Exxonmobil Beaumont Refinery",
       "Sabine power station",
       "ExxonMobil Beaumont Refinery power station"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
@@ -3666,7 +1917,8 @@
      "z": 6.26,
      "matched": [
       "Hwange power station"
-     ]
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
@@ -3745,37 +1997,23 @@
       "Puerto Cabello",
       "Venterminals",
       "Valencia (city)"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "conflict",
-     "label": "Missile strikes near Dhahran",
-     "why": "Saudi Aramco Ras Tanura Refinery, Bahrain Petroleum Company Refinery, Bahrain Hidd FLNG Terminal and 22 more within 75 km. In the news: Saudi aramco in Houthi crosshairs as missile attacks threaten Kingdoms energy hub.",
-     "url": "https://www.geo.tv/latest/686388-saudi-aramco-in-houthi-crosshairs-as-missile-attacks-threaten-kingdoms-energy-hub",
+     "label": "Strikes near Kabul",
+     "why": "Kabul (≈3.3 M people) within 25 km. In the news: Afghanistan says 400 people killed in Pakistan strike on Kabul hospital.",
+     "url": "https://www.fortmorgantimes.com/2026/03/16/afghanistan-pakistan-hospital-strike/",
      "shocks": [
       [
        "zone",
        [
-        50.14,
-        26.3,
-        75
+        69.18,
+        34.52,
+        25
        ],
-       0.7
-      ],
-      [
-       "cable",
-       "al-khobar-saudi-arabia",
-       1
-      ],
-      [
-       "cable",
-       "amwaj-island-bahrain",
-       1
-      ],
-      [
-       "cable",
-       "manama-bahrain",
-       1
+       0.65
       ]
      ],
      "levels": {
@@ -3783,98 +2021,59 @@
        [
         "zone",
         [
-         50.14,
-         26.3,
-         15
+         69.18,
+         34.52,
+         10
         ],
-        0.3
+        0.25
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         50.14,
-         26.3,
-         75
+         69.18,
+         34.52,
+         25
         ],
-        0.7
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
+        0.65
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         50.14,
-         26.3,
-         135
+         69.18,
+         34.52,
+         45
         ],
-        0.95
-       ],
-       [
-        "cable",
-        "al-khobar-saudi-arabia",
-        1
-       ],
-       [
-        "cable",
-        "amwaj-island-bahrain",
-        1
-       ],
-       [
-        "cable",
-        "manama-bahrain",
-        1
+        0.9
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Al Dammam power plant, is hit, 30% damage within 15 km.",
-      "cur": "As reported: 25 sites within 75 km, 70% damage. Nearby cables cut.",
-      "esc": "Spreads to 135 km, 95% damage, reaching 11 more sites (Ain dar Oil Field (Saudi Arabia), SATORP Saudi Aramco Total Jubail Refinery …). Nearby cables cut."
+      "de": "Calms down: only the nearest site, Kabul, is hit, 25% damage within 10 km.",
+      "cur": "As reported: 1 site within 25 km, 65% damage.",
+      "esc": "Spreads to 45 km, 90% damage."
      },
-     "trend": "rising",
-     "likely": "esc",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      50.14,
-      26.3
+      69.18,
+      34.52
      ],
      "months": [
-      "2026-04",
-      "2026-07",
-      "2026-10"
+      "2026-01",
+      "2026-02",
+      "2026-03"
      ],
-     "place": "Dhahran, Ash Sharqiyah, Saudi Arabia",
-     "t": "2026-10-13T00:00:00Z",
-     "z": 219.6,
+     "place": "Kabul, Kabol, Afghanistan",
+     "t": "2026-03-01T00:00:00Z",
+     "z": 719.6,
      "matched": [
-      "Ras  Tannurah",
-      "Abqaiq Oil Field (Saudi Arabia)",
-      "Saudi Aramco Ras Tanura Refinery",
-      "Qatif Oil Field (Saudi Arabia)",
-      "Khuff Gas Field (Bahrain)",
-      "Bahrain Petroleum Company Refinery",
-      "Sitrah",
-      "Bahrain Hidd FLNG Terminal",
-      "Al Khobar, Saudi Arabia",
-      "Amwaj Island, Bahrain",
-      "Manama, Bahrain"
-     ]
+      "Kabul"
+     ],
+     "view": "security"
     },
     {
      "cat": "flood",
@@ -3952,7 +2151,8 @@
       "Teotleco Oil and Gas Field (Chiapas; Tabasco, Mexico) +12",
       "Ángel Albino Corzo (Peñitas)",
       "Manuel Moreno Torres (Chicoasén)"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
@@ -4031,19 +2231,20 @@
       "Nishihara",
       "Yoshinoura thermal power plant",
       "Nakagusuku LNG Terminal"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
-     "label": "Wildfire in Bosnia and Herzegovina",
-     "why": "Gacko Thermal Power Plant within 30 km; about 5,314 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1031787",
+     "label": "Wildfire in Australia",
+     "why": "Gove within 30 km; about 6,211 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033618",
      "shocks": [
       [
        "zone",
        [
-        18.46,
-        43.06,
+        136.86,
+        -12.35,
         15
        ],
        0.3
@@ -4054,8 +2255,8 @@
        [
         "zone",
         [
-         18.46,
-         43.06,
+         136.86,
+         -12.35,
          10
         ],
         0.15
@@ -4065,8 +2266,8 @@
        [
         "zone",
         [
-         18.46,
-         43.06,
+         136.86,
+         -12.35,
          15
         ],
         0.3
@@ -4076,8 +2277,8 @@
        [
         "zone",
         [
-         18.46,
-         43.06,
+         136.86,
+         -12.35,
          25
         ],
         0.55
@@ -4092,19 +2293,20 @@
      "trend": "steady",
      "likely": "cur",
      "at": [
-      18.46,
-      43.06
+      136.86,
+      -12.35
      ],
      "months": [
-      "2026-08",
-      "2026-09"
+      "2026-09",
+      "2026-10"
      ],
-     "place": "Wildfire in Bosnia and Herzegovina",
-     "t": "2026-09-03T19:00:00Z",
-     "z": 5.314,
+     "place": "Wildfire in Australia",
+     "t": "2026-10-31T19:00:00Z",
+     "z": 6.211,
      "matched": [
-      "Gacko Thermal Power Plant"
-     ]
+      "Gove"
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
@@ -4251,22 +2453,38 @@
      "z": 108.0,
      "matched": [
       "Ohira"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "conflict",
-     "label": "Fighting near Kabul",
-     "why": "Kabul (≈3.3 M people) within 25 km. In the news: Pakistan bombards Kabul other cities as clashes with Afghanistan intensify.",
-     "url": "https://www.firstpost.com/world/pakistan-bombards-kabul-other-cities-as-clashes-with-afghanistan-intensify-13984185.html",
+     "label": "Missile strikes near Dhahran",
+     "why": "Saudi Aramco Ras Tanura Refinery, Bahrain Petroleum Company Refinery, Bahrain Hidd FLNG Terminal and 22 more within 75 km. In the news: Saudi aramco in Houthi crosshairs as missile attacks threaten Kingdoms energy hub.",
+     "url": "https://www.geo.tv/latest/686388-saudi-aramco-in-houthi-crosshairs-as-missile-attacks-threaten-kingdoms-energy-hub",
      "shocks": [
       [
        "zone",
        [
-        69.18,
-        34.52,
-        25
+        50.14,
+        26.3,
+        75
        ],
-       0.65
+       0.7
+      ],
+      [
+       "cable",
+       "al-khobar-saudi-arabia",
+       1
+      ],
+      [
+       "cable",
+       "amwaj-island-bahrain",
+       1
+      ],
+      [
+       "cable",
+       "manama-bahrain",
+       1
       ]
      ],
      "levels": {
@@ -4274,57 +2492,99 @@
        [
         "zone",
         [
-         69.18,
-         34.52,
-         10
+         50.14,
+         26.3,
+         15
         ],
-        0.25
+        0.3
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         69.18,
-         34.52,
-         25
+         50.14,
+         26.3,
+         75
         ],
-        0.65
+        0.7
+       ],
+       [
+        "cable",
+        "al-khobar-saudi-arabia",
+        1
+       ],
+       [
+        "cable",
+        "amwaj-island-bahrain",
+        1
+       ],
+       [
+        "cable",
+        "manama-bahrain",
+        1
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         69.18,
-         34.52,
-         45
+         50.14,
+         26.3,
+         135
         ],
-        0.9
+        0.95
+       ],
+       [
+        "cable",
+        "al-khobar-saudi-arabia",
+        1
+       ],
+       [
+        "cable",
+        "amwaj-island-bahrain",
+        1
+       ],
+       [
+        "cable",
+        "manama-bahrain",
+        1
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Kabul, is hit, 25% damage within 10 km.",
-      "cur": "As reported: 1 site within 25 km, 65% damage.",
-      "esc": "Spreads to 45 km, 90% damage."
+      "de": "Calms down: only the nearest site, Al Dammam power plant, is hit, 30% damage within 15 km.",
+      "cur": "As reported: 25 sites within 75 km, 70% damage. Nearby cables cut.",
+      "esc": "Spreads to 135 km, 95% damage, reaching 11 more sites (Ain dar Oil Field (Saudi Arabia), SATORP Saudi Aramco Total Jubail Refinery …). Nearby cables cut."
      },
-     "trend": "steady",
-     "likely": "cur",
+     "trend": "rising",
+     "likely": "esc",
      "at": [
-      69.18,
-      34.52
+      50.14,
+      26.3
      ],
      "months": [
-      "2026-01",
-      "2026-02"
+      "2026-04",
+      "2026-07",
+      "2026-10"
      ],
-     "place": "Kabul, Kabol, Afghanistan",
-     "t": "2026-02-27T00:00:00Z",
-     "z": 593.4,
+     "place": "Dhahran, Ash Sharqiyah, Saudi Arabia",
+     "t": "2026-10-13T00:00:00Z",
+     "z": 219.6,
      "matched": [
-      "Kabul"
-     ]
+      "Ras  Tannurah",
+      "Abqaiq Oil Field (Saudi Arabia)",
+      "Saudi Aramco Ras Tanura Refinery",
+      "Qatif Oil Field (Saudi Arabia)",
+      "Khuff Gas Field (Bahrain)",
+      "Bahrain Petroleum Company Refinery",
+      "Sitrah",
+      "Bahrain Hidd FLNG Terminal",
+      "Al Khobar, Saudi Arabia",
+      "Amwaj Island, Bahrain",
+      "Manama, Bahrain"
+     ],
+     "view": "cablesnavy"
     },
     {
      "cat": "flood",
@@ -4455,22 +2715,23 @@
       "Paz Oil Ashdod Refinery",
       "Zomet power station",
       "Eshkol power station"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
-     "label": "Tropical Cyclone Gezani",
-     "why": "Antananarivo (city), Toamasina within 150 km; winds up to 70 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/sh2126.tcw",
+     "label": "Tropical Cyclone Arnab",
+     "why": "ONGC Tatipaka Refinery, Konaseema Combined Cycle power plant, Machilipatnam and more within 150 km; winds up to 100 knots (NASA EONET).",
+     "url": "https://www.metoc.navy.mil/jtwc/products/io0226.tcw",
      "shocks": [
       [
        "zone",
        [
-        48.3,
-        -18.2,
+        81.6,
+        16.4,
         150
        ],
-       0.35
+       0.5
       ]
      ],
      "levels": {
@@ -4478,70 +2739,77 @@
        [
         "zone",
         [
-         48.3,
-         -18.2,
+         81.6,
+         16.4,
          90
         ],
-        0.2
+        0.25
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         48.3,
-         -18.2,
+         81.6,
+         16.4,
          150
         ],
-        0.35
+        0.5
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         48.3,
-         -18.2,
+         81.6,
+         16.4,
          200
         ],
-        0.6
+        0.75
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
+      "de": "Lighter than feared: 90 km around the storm's landfall, 25% damage, repaired fast.",
+      "cur": "As reported: 150 km around the storm's landfall, 50% damage.",
+      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 75% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      48.3,
-      -18.2
+      81.6,
+      16.4
      ],
      "months": [
-      "2026-02"
+      "2026-10"
      ],
-     "place": "Tropical Cyclone Gezani",
-     "t": "2026-02-11T00:00:00Z",
-     "z": 70.0,
+     "place": "Tropical Cyclone Arnab",
+     "t": "2026-10-27T18:00:00Z",
+     "z": 100.0,
      "matched": [
-      "Antananarivo (city)",
-      "Toamasina"
-     ]
+      "ONGC Tatipaka Refinery",
+      "Konaseema Combined Cycle power plant",
+      "Machilipatnam",
+      "GREL Combined Cycle power plant (Rajahmundry)",
+      "Vemagiri Combined Cycle power plant",
+      "Jegurupadu Combined Cycle power plant",
+      "Cluster 2 Oil and Gas Field (India)",
+      "Gautami Combined Cycle power plant"
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
-     "label": "Wildfire Ross, Palo Pinto, Texas",
-     "why": "R W Miller power station within 30 km; about 32,400 hectares burnt (NASA EONET).",
-     "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-267549",
+     "label": "Wildfire in Bosnia and Herzegovina",
+     "why": "Gacko Thermal Power Plant within 30 km; about 5,314 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1031787",
      "shocks": [
       [
        "zone",
        [
-        -98.34,
-        32.76,
-        25
+        18.46,
+        43.06,
+        15
        ],
        0.3
       ]
@@ -4551,9 +2819,9 @@
        [
         "zone",
         [
-         -98.34,
-         32.76,
-         15
+         18.46,
+         43.06,
+         10
         ],
         0.15
        ]
@@ -4562,9 +2830,9 @@
        [
         "zone",
         [
-         -98.34,
-         32.76,
-         25
+         18.46,
+         43.06,
+         15
         ],
         0.3
        ]
@@ -4573,34 +2841,36 @@
        [
         "zone",
         [
-         -98.34,
-         32.76,
-         40
+         18.46,
+         43.06,
+         25
         ],
         0.55
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 15 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 25 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 40 km at 55% damage."
+      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
+      "cur": "As reported: 15 km around the fire, 30% damage.",
+      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      -98.34,
-      32.76
+      18.46,
+      43.06
      ],
      "months": [
-      "2026-08"
+      "2026-08",
+      "2026-09"
      ],
-     "place": "Wildfire Ross, Palo Pinto, Texas",
-     "t": "2026-08-24T14:12:00Z",
-     "z": 32.400000000000006,
+     "place": "Wildfire in Bosnia and Herzegovina",
+     "t": "2026-09-03T19:00:00Z",
+     "z": 5.314,
      "matched": [
-      "R W Miller power station"
-     ]
+      "Gacko Thermal Power Plant"
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
@@ -4677,22 +2947,28 @@
       "Puerto Cabello",
       "Puerto Borburata",
       "Valencia (city)"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "conflict",
-     "label": "Drone strikes near Tripoli",
-     "why": "NOC Zawia Refinery, Mina Tarabulus (Tripoli) (oil port), Az Zawiya (oil port) and 6 more within 60 km. In the news: Drone strike sparks massive blaze at Libyas zawiya refinery.",
-     "url": "https://www.wsls.com/news/world/2026/08/11/drone-strike-sparks-massive-blaze-at-libyas-zawiya-refinery/",
+     "label": "Drone strikes near Benghazi",
+     "why": "North Benghazi power station (1.7 GW, gas) and Banghazi (≈1.2 M people) within 25 km. In the news: 2 Libyan naval personnel die from wounds sustained in Benghazi port drone attack.",
+     "url": "http://www.thegazette.com/news/world/ukrainian-drones-hit-a-russian-warship-at-a-naval-base-in-libya-zelenskyy-says/article_9e5afefc-2362-55cb-b55f-a2d1672ed349.html",
      "shocks": [
       [
        "zone",
        [
-        13.18,
-        32.89,
-        60
+        20.07,
+        32.11,
+        25
        ],
-       0.55
+       0.65
+      ],
+      [
+       "cable",
+       "benghazi-libya",
+       1
       ]
      ],
      "levels": {
@@ -4700,64 +2976,69 @@
        [
         "zone",
         [
-         13.18,
-         32.89,
+         20.07,
+         32.11,
          10
         ],
-        0.2
+        0.25
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         13.18,
-         32.89,
-         60
+         20.07,
+         32.11,
+         25
         ],
-        0.55
+        0.65
+       ],
+       [
+        "cable",
+        "benghazi-libya",
+        1
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         13.18,
-         32.89,
-         110
+         20.07,
+         32.11,
+         45
         ],
-        0.8
+        0.9
+       ],
+       [
+        "cable",
+        "benghazi-libya",
+        1
        ]
       ]
      },
      "lv": {
-      "de": "Calms down: only the nearest site, Tripoli, is hit, 20% damage within 10 km.",
-      "cur": "As reported: 9 sites within 60 km, 55% damage.",
-      "esc": "Spreads to 110 km, 80% damage, reaching 1 more site (Bahr Es Salam (Structures B&C) Oil and Gas Field (Libya))."
+      "de": "Calms down: only the nearest site, Banghazi, is hit, 25% damage within 10 km.",
+      "cur": "As reported: 2 sites within 25 km, 65% damage. Nearby cables cut.",
+      "esc": "Spreads to 45 km, 90% damage. Nearby cables cut."
      },
-     "trend": "rising",
-     "likely": "esc",
+     "trend": "easing",
+     "likely": "de",
      "at": [
-      13.18,
-      32.89
+      20.07,
+      32.11
      ],
      "months": [
-      "2026-08"
+      "2026-11"
      ],
-     "place": "Tripoli, Tarabulus, Libya",
-     "t": "2026-08-11T00:00:00Z",
-     "z": 322.2,
+     "place": "Benghazi, Banghazi, Libya",
+     "t": "2026-11-23T00:00:00Z",
+     "z": 364.8,
      "matched": [
-      "Mina Tarabulus (Tripoli)",
-      "Az Zawiya",
-      "NOC Zawia Refinery",
-      "Tahara Oil and Gas Field (Libya)",
-      "South Tripoli power station",
-      "West Tripoli power station",
-      "West Tripoli Thermal power station",
-      "Al Zawiya power station",
-      "Tripoli, Libya"
-     ]
+      "North Benghazi power station",
+      "Banghazi",
+      "Benghazi, Libya"
+     ],
+     "view": "cablesnavy"
     },
     {
      "cat": "flood",
@@ -4832,22 +3113,23 @@
       "Dai Ninh",
       "Ham Thuan - Da Mi",
       "Dong Nai 4"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
-     "label": "Tropical Cyclone 01B",
-     "why": "Vishakhapatnam, HPCL Visakh Refinery, Vishakhapatnam (city) and more within 150 km; winds up to 45 knots (NASA EONET).",
-     "url": "https://www.metoc.navy.mil/jtwc/products/io0126.tcw",
+     "label": "Tropical Cyclone Gezani",
+     "why": "Antananarivo (city), Toamasina within 150 km; winds up to 70 knots (NASA EONET).",
+     "url": "https://www.metoc.navy.mil/jtwc/products/sh2126.tcw",
      "shocks": [
       [
        "zone",
        [
-        84,
-        17.8,
+        48.3,
+        -18.2,
         150
        ],
-       0.2
+       0.35
       ]
      ],
      "levels": {
@@ -4855,74 +3137,71 @@
        [
         "zone",
         [
-         84,
-         17.8,
+         48.3,
+         -18.2,
          90
         ],
-        0.1
+        0.2
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         84,
-         17.8,
+         48.3,
+         -18.2,
          150
         ],
-        0.2
+        0.35
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         84,
-         17.8,
+         48.3,
+         -18.2,
          200
         ],
-        0.45
+        0.6
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 90 km around the storm's landfall, 10% damage, repaired fast.",
-      "cur": "As reported: 150 km around the storm's landfall, 20% damage.",
-      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 45% damage."
+      "de": "Lighter than feared: 90 km around the storm's landfall, 20% damage, repaired fast.",
+      "cur": "As reported: 150 km around the storm's landfall, 35% damage.",
+      "esc": "Worse: storm surge and inland flooding spread the damage, to 200 km at 60% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      84,
-      17.8
+      48.3,
+      -18.2
      ],
      "months": [
-      "2026-09"
+      "2026-02"
      ],
-     "place": "Tropical Cyclone 01B",
-     "t": "2026-09-23T12:00:00Z",
-     "z": 45.0,
+     "place": "Tropical Cyclone Gezani",
+     "t": "2026-02-11T00:00:00Z",
+     "z": 70.0,
      "matched": [
-      "Vishakhapatnam",
-      "HPCL Visakh Refinery",
-      "Vishakhapatnam (city)",
-      "Vizag Steel Plant power station",
-      "Vizag Thermal Power Plant",
-      "Simhadri power station"
-     ]
+      "Antananarivo (city)",
+      "Toamasina"
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
-     "label": "Wildfire in Türkiye",
-     "why": "Erzin power station within 30 km; about 7,417 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1031706",
+     "label": "Wildfire Ross, Palo Pinto, Texas",
+     "why": "R W Miller power station within 30 km; about 32,400 hectares burnt (NASA EONET).",
+     "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-267549",
      "shocks": [
       [
        "zone",
        [
-        36.08,
-        37.15,
-        15
+        -98.34,
+        32.76,
+        25
        ],
        0.3
       ]
@@ -4932,9 +3211,9 @@
        [
         "zone",
         [
-         36.08,
-         37.15,
-         10
+         -98.34,
+         32.76,
+         15
         ],
         0.15
        ]
@@ -4943,9 +3222,9 @@
        [
         "zone",
         [
-         36.08,
-         37.15,
-         15
+         -98.34,
+         32.76,
+         25
         ],
         0.3
        ]
@@ -4954,34 +3233,35 @@
        [
         "zone",
         [
-         36.08,
-         37.15,
-         25
+         -98.34,
+         32.76,
+         40
         ],
         0.55
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
+      "de": "Lighter than feared: 15 km around the fire, 15% damage, repaired fast.",
+      "cur": "As reported: 25 km around the fire, 30% damage.",
+      "esc": "Worse: wind drives the fire further, to 40 km at 55% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      36.08,
-      37.15
+      -98.34,
+      32.76
      ],
      "months": [
       "2026-08"
      ],
-     "place": "Wildfire in Türkiye",
-     "t": "2026-08-29T19:00:00Z",
-     "z": 7.417,
+     "place": "Wildfire Ross, Palo Pinto, Texas",
+     "t": "2026-08-24T14:12:00Z",
+     "z": 32.400000000000006,
      "matched": [
-      "Erzin power station"
-     ]
+      "R W Miller power station"
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
@@ -5053,7 +3333,8 @@
      "z": 108.0,
      "matched": [
       "Davao San Miguel power station"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "conflict",
@@ -5128,7 +3409,8 @@
       "Kamskaya HPP",
       "Perm CHP-9 power station",
       "Perm GRES power station"
-     ]
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "flood",
@@ -5205,19 +3487,20 @@
       "Nashpa Oil and Gas Field (Pakistan) +4",
       "Mardankhel Oil and Gas Field (Pakistan) +1",
       "Mela Oil and Gas Field (Pakistan)"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
-     "label": "Tropical Storm Melissa",
-     "why": "Port Kaiser, Montego Bay LNG Terminal, Rocky Point and more within 150 km; winds up to 160 knots (NASA EONET).",
-     "url": "https://www.nhc.noaa.gov/archive/2025/MELISSA.shtml",
+     "label": "Hurricane Simon",
+     "why": "Manzanillo (Manuel Álvarez Moreno) power station, Manzanillo, Manzanillo (Mexico) LNG Terminal within 150 km; winds up to 135 knots (NASA EONET).",
+     "url": "https://www.metoc.navy.mil/jtwc/products/ep2026.tcw",
      "shocks": [
       [
        "zone",
        [
-        -77.9,
-        17.9,
+        -105,
+        18.4,
         150
        ],
        0.7
@@ -5228,8 +3511,8 @@
        [
         "zone",
         [
-         -77.9,
-         17.9,
+         -105,
+         18.4,
          90
         ],
         0.35
@@ -5239,8 +3522,8 @@
        [
         "zone",
         [
-         -77.9,
-         17.9,
+         -105,
+         18.4,
          150
         ],
         0.7
@@ -5250,8 +3533,8 @@
        [
         "zone",
         [
-         -77.9,
-         17.9,
+         -105,
+         18.4,
          200
         ],
         0.95
@@ -5266,37 +3549,34 @@
      "trend": "steady",
      "likely": "cur",
      "at": [
-      -77.9,
-      17.9
+      -105,
+      18.4
      ],
      "months": [
-      "2025-10"
+      "2026-10"
      ],
-     "place": "Tropical Storm Melissa",
-     "t": "2025-10-28T15:00:00Z",
-     "z": 160.0,
+     "place": "Hurricane Simon",
+     "t": "2026-10-11T06:00:00Z",
+     "z": 135.0,
      "matched": [
-      "Port Kaiser",
-      "Montego Bay LNG Terminal",
-      "Rocky Point",
-      "Port Esquivel",
-      "Old Harbour FSRU",
-      "Petrojam Kingston Refinery",
-      "Kingston"
-     ]
+      "Manzanillo (Manuel Álvarez Moreno) power station",
+      "Manzanillo",
+      "Manzanillo (Mexico) LNG Terminal"
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
-     "label": "Wildfire in Australia",
-     "why": "Gove within 30 km; about 7,369 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1032175",
+     "label": "Wildfire in India",
+     "why": "Parichha power station within 30 km; about 14,188 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033959",
      "shocks": [
       [
        "zone",
        [
-        136.64,
-        -12.35,
-        15
+        78.89,
+        25.72,
+        25
        ],
        0.3
       ]
@@ -5306,9 +3586,9 @@
        [
         "zone",
         [
-         136.64,
-         -12.35,
-         10
+         78.89,
+         25.72,
+         15
         ],
         0.15
        ]
@@ -5317,9 +3597,9 @@
        [
         "zone",
         [
-         136.64,
-         -12.35,
-         15
+         78.89,
+         25.72,
+         25
         ],
         0.3
        ]
@@ -5328,49 +3608,50 @@
        [
         "zone",
         [
-         136.64,
-         -12.35,
-         25
+         78.89,
+         25.72,
+         40
         ],
         0.55
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 10 km around the fire, 15% damage, repaired fast.",
-      "cur": "As reported: 15 km around the fire, 30% damage.",
-      "esc": "Worse: wind drives the fire further, to 25 km at 55% damage."
+      "de": "Lighter than feared: 15 km around the fire, 15% damage, repaired fast.",
+      "cur": "As reported: 25 km around the fire, 30% damage.",
+      "esc": "Worse: wind drives the fire further, to 40 km at 55% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      136.64,
-      -12.35
+      78.89,
+      25.72
      ],
      "months": [
-      "2026-09"
+      "2026-11"
      ],
-     "place": "Wildfire in Australia",
-     "t": "2026-09-11T19:00:00Z",
-     "z": 7.369,
+     "place": "Wildfire in India",
+     "t": "2026-11-12T19:00:00Z",
+     "z": 14.188,
      "matched": [
-      "Gove"
-     ]
+      "Parichha power station"
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
-     "label": "M7.6 earthquake near Aomori Prefecture",
-     "why": "Higashi-Dori, Hachinohe LNG Terminal, Hachinohe thermal power station within 120 km (USGS, yellow alert for damage).",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rtdt",
+     "label": "M6.7 earthquake near Ōfunato",
+     "why": "Ofunato within 40 km (USGS, green alert for damage).",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000sxwq",
      "shocks": [
       [
        "zone",
        [
-        142.18,
-        41.0,
-        120
+        142.16,
+        38.94,
+        40
        ],
-       0.3
+       0.15
       ]
      ],
      "levels": {
@@ -5378,63 +3659,57 @@
        [
         "zone",
         [
-         142.18,
-         41.0,
-         75
+         142.16,
+         38.94,
+         25
         ],
-        0.15
+        0.1
        ]
       ],
       "cur": [
        [
         "zone",
         [
-         142.18,
-         41.0,
-         120
+         142.16,
+         38.94,
+         40
         ],
-        0.3
+        0.15
        ]
       ],
       "esc": [
        [
         "zone",
         [
-         142.18,
-         41.0,
-         180
+         142.16,
+         38.94,
+         60
         ],
-        0.55
-       ],
-       [
-        "fab",
-        "japan-semiconductor-iwate",
-        0.55
+        0.4
        ]
       ]
      },
      "lv": {
-      "de": "Lighter than feared: 75 km around the epicentre, 15% damage, repaired fast.",
-      "cur": "As reported: 120 km around the epicentre, 30% damage.",
-      "esc": "Worse: aftershocks and landslides spread the damage, to 180 km at 55% damage. Chip fabs inside: Iwate."
+      "de": "Lighter than feared: 25 km around the epicentre, 10% damage, repaired fast.",
+      "cur": "As reported: 40 km around the epicentre, 15% damage.",
+      "esc": "Worse: aftershocks and landslides spread the damage, to 60 km at 40% damage."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      142.18,
-      41.0
+      142.16,
+      38.94
      ],
      "months": [
-      "2025-12"
+      "2026-05"
      ],
-     "place": "Aomori Prefecture, Japan",
-     "t": "2025-12-08T14:15:09Z",
-     "z": 91.0,
+     "place": "Ōfunato, Japan",
+     "t": "2026-05-15T11:22:01Z",
+     "z": 67.0,
      "matched": [
-      "Higashi-Dori",
-      "Hachinohe LNG Terminal",
-      "Hachinohe thermal power station"
-     ]
+      "Ofunato"
+     ],
+     "view": "disasters"
     },
     {
      "cat": "conflict",
@@ -5512,7 +3787,8 @@
       "Eumseong power station",
       "Gunsan CC power station",
       "Daejeon"
-     ]
+     ],
+     "view": "warinfra"
     },
     {
      "cat": "flood",
@@ -5585,7 +3861,8 @@
      "z": 40,
      "matched": [
       "Nairobi (city)"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "storm",
@@ -5664,19 +3941,20 @@
       "Gorgon LNG Terminal — T1",
       "Gorgon LNG Terminal — T2",
       "Gorgon LNG Terminal — T3"
-     ]
+     ],
+     "view": "disasters"
     },
     {
      "cat": "fire",
-     "label": "Wildfire in Russian Federation",
-     "why": "Termokarstovoye Oil and Gas Field (Yamalo-Nenets Autonomous Okrug, Russia) within 30 km; about 6,126 hectares burnt (NASA EONET).",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1030659",
+     "label": "Wildfire in Türkiye",
+     "why": "Erzin power station within 30 km; about 7,417 hectares burnt (NASA EONET).",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1031706",
      "shocks": [
       [
        "zone",
        [
-        82.95,
-        65.31,
+        36.08,
+        37.15,
         15
        ],
        0.3
@@ -5687,8 +3965,8 @@
        [
         "zone",
         [
-         82.95,
-         65.31,
+         36.08,
+         37.15,
          10
         ],
         0.15
@@ -5698,8 +3976,8 @@
        [
         "zone",
         [
-         82.95,
-         65.31,
+         36.08,
+         37.15,
          15
         ],
         0.3
@@ -5709,8 +3987,8 @@
        [
         "zone",
         [
-         82.95,
-         65.31,
+         36.08,
+         37.15,
          25
         ],
         0.55
@@ -5725,30 +4003,31 @@
      "trend": "steady",
      "likely": "cur",
      "at": [
-      82.95,
-      65.31
+      36.08,
+      37.15
      ],
      "months": [
       "2026-08"
      ],
-     "place": "Wildfire in Russian Federation",
-     "t": "2026-08-14T19:00:00Z",
-     "z": 6.126,
+     "place": "Wildfire in Türkiye",
+     "t": "2026-08-29T19:00:00Z",
+     "z": 7.417,
      "matched": [
-      "Termokarstovoye Oil and Gas Field (Yamalo-Nenets Autonomous Okrug, Russia)"
-     ]
+      "Erzin power station"
+     ],
+     "view": "fire"
     },
     {
      "cat": "quake",
-     "label": "M6.7 earthquake near Ōfunato",
-     "why": "Ofunato within 40 km (USGS, green alert for damage).",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000sxwq",
+     "label": "M6.6 earthquake near Yilan",
+     "why": "Su-Ao, Longder power station within 40 km (USGS, green alert for damage).",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl2n",
      "shocks": [
       [
        "zone",
        [
-        142.16,
-        38.94,
+        122.04,
+        24.68,
         40
        ],
        0.15
@@ -5759,8 +4038,8 @@
        [
         "zone",
         [
-         142.16,
-         38.94,
+         122.04,
+         24.68,
          25
         ],
         0.1
@@ -5770,8 +4049,8 @@
        [
         "zone",
         [
-         142.16,
-         38.94,
+         122.04,
+         24.68,
          40
         ],
         0.15
@@ -5781,10 +4060,15 @@
        [
         "zone",
         [
-         142.16,
-         38.94,
+         122.04,
+         24.68,
          60
         ],
+        0.4
+       ],
+       [
+        "fab",
+        "onsemi-keelung-plant",
         0.4
        ]
       ]
@@ -5792,23 +4076,25 @@
      "lv": {
       "de": "Lighter than feared: 25 km around the epicentre, 10% damage, repaired fast.",
       "cur": "As reported: 40 km around the epicentre, 15% damage.",
-      "esc": "Worse: aftershocks and landslides spread the damage, to 60 km at 40% damage."
+      "esc": "Worse: aftershocks and landslides spread the damage, to 60 km at 40% damage. Chip fabs inside: Keelung Plant."
      },
      "trend": "steady",
      "likely": "cur",
      "at": [
-      142.16,
-      38.94
+      122.04,
+      24.68
      ],
      "months": [
-      "2026-05"
+      "2025-12"
      ],
-     "place": "Ōfunato, Japan",
-     "t": "2026-05-15T11:22:01Z",
-     "z": 67.0,
+     "place": "Yilan, Taiwan",
+     "t": "2025-12-27T15:05:55Z",
+     "z": 66.0,
      "matched": [
-      "Ofunato"
-     ]
+      "Su-Ao",
+      "Longder power station"
+     ],
+     "view": "disasters"
     }
    ]
   }
